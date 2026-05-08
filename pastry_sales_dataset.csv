@@ -1,0 +1,1001 @@
+order_id,customer_name,pastry_type,pastry_name,flavor,branch,payment_method,quantity,unit_price,order_date,total_sales,delivery_date
+ORD-1000,Customer 103,Muffin,Fudge Brownie,Cheese,Tacurong,Bank Transfer,8,144,2026-01-01 00:00:00,1152,2026-01-03 00:00:00
+ORD-1001,Customer 436,Muffin,Chocolate Cake,Caramel,General Santos,GCash,10,303,2026-01-01 01:00:00,3030,2026-01-04 01:00:00
+ORD-1002,Customer 861,Brownie,Chocolate Cake,Caramel,Davao,Bank Transfer,1,406,2026-01-01 02:00:00,406,2026-01-03 02:00:00
+ORD-1003,Customer 271,Cake,Glazed Donut,Vanilla,Tacurong,Cash,4,79,2026-01-01 03:00:00,316,2026-01-03 03:00:00
+ORD-1004,Customer 107,Croissant,Glazed Donut,Ube,Davao,Bank Transfer,4,298,2026-01-01 04:00:00,1192,2026-01-03 04:00:00
+ORD-1005,Customer 72,Cake,Butter Cookie,Chocolate,General Santos,Bank Transfer,7,475,2026-01-01 05:00:00,3325,2026-01-04 05:00:00
+ORD-1006,Customer 701,Bread,Cheese Bread,Blueberry,Davao,GCash,7,82,2026-01-01 06:00:00,574,2026-01-03 06:00:00
+ORD-1007,Customer 21,Brownie,Blueberry Muffin,Cheese,Cotabato,Credit Card,8,278,2026-01-01 07:00:00,2224,2026-01-04 07:00:00
+ORD-1008,Customer 615,Cake,Blueberry Muffin,Caramel,Cotabato,Credit Card,5,61,2026-01-01 08:00:00,305,2026-01-02 08:00:00
+ORD-1009,Customer 122,Cookie,Blueberry Muffin,Cheese,Davao,Bank Transfer,7,167,2026-01-01 09:00:00,1169,2026-01-04 09:00:00
+ORD-1010,Customer 467,Muffin,Butter Cookie,Vanilla,Tacurong,Bank Transfer,8,399,2026-01-01 10:00:00,3192,2026-01-02 10:00:00
+ORD-1011,Customer 215,Bread,Glazed Donut,Blueberry,Tacurong,Credit Card,9,204,2026-01-01 11:00:00,1836,2026-01-04 11:00:00
+ORD-1012,Customer 331,Brownie,Almond Croissant,Caramel,Tacurong,Credit Card,3,472,2026-01-01 12:00:00,1416,2026-01-03 12:00:00
+ORD-1013,Customer 459,Cake,Fudge Brownie,Cheese,Davao,GCash,3,442,2026-01-01 13:00:00,1326,2026-01-04 13:00:00
+ORD-1014,Customer 88,Croissant,Fudge Brownie,Chocolate,Tacurong,Cash,4,295,2026-01-01 14:00:00,1180,2026-01-03 14:00:00
+ORD-1015,Customer 373,Cookie,Almond Croissant,Ube,General Santos,Bank Transfer,5,454,2026-01-01 15:00:00,2270,2026-01-02 15:00:00
+ORD-1016,Customer 100,Cookie,Butter Cookie,Vanilla,Cotabato,Credit Card,10,381,2026-01-01 16:00:00,3810,2026-01-04 16:00:00
+ORD-1017,Customer 872,Cake,Almond Croissant,Blueberry,General Santos,Bank Transfer,1,296,2026-01-01 17:00:00,296,2026-01-03 17:00:00
+ORD-1018,Customer 664,Muffin,Blueberry Muffin,Vanilla,Tacurong,Bank Transfer,7,78,2026-01-01 18:00:00,546,2026-01-02 18:00:00
+ORD-1019,Customer 131,Cake,Cheese Bread,Chocolate,General Santos,Credit Card,9,210,2026-01-01 19:00:00,1890,2026-01-02 19:00:00
+ORD-1020,Customer 662,Bread,Chocolate Cake,Blueberry,Tacurong,GCash,8,284,2026-01-01 20:00:00,2272,2026-01-04 20:00:00
+ORD-1021,Customer 309,Cake,Fudge Brownie,Vanilla,Davao,Bank Transfer,5,239,2026-01-01 21:00:00,1195,2026-01-02 21:00:00
+ORD-1022,Customer 770,Cookie,Glazed Donut,Strawberry,General Santos,GCash,4,166,2026-01-01 22:00:00,664,2026-01-03 22:00:00
+ORD-1023,Customer 344,Brownie,Glazed Donut,Chocolate,Davao,Credit Card,7,320,2026-01-01 23:00:00,2240,2026-01-02 23:00:00
+ORD-1024,Customer 492,Cake,Butter Cookie,Chocolate,Davao,Cash,5,307,2026-01-02 00:00:00,1535,2026-01-03 00:00:00
+ORD-1025,Customer 414,Muffin,Glazed Donut,Chocolate,Koronadal,Cash,7,229,2026-01-02 01:00:00,1603,2026-01-04 01:00:00
+ORD-1026,Customer 806,Brownie,Blueberry Muffin,Strawberry,Tacurong,Bank Transfer,1,422,2026-01-02 02:00:00,422,2026-01-03 02:00:00
+ORD-1027,Customer 386,Croissant,Fudge Brownie,Strawberry,Cotabato,Credit Card,1,221,2026-01-02 03:00:00,221,2026-01-03 03:00:00
+ORD-1028,Customer 192,Donut,Almond Croissant,Cheese,Tacurong,GCash,10,487,2026-01-02 04:00:00,4870,2026-01-03 04:00:00
+ORD-1029,Customer 956,Cake,Blueberry Muffin,Caramel,Cotabato,Bank Transfer,3,323,2026-01-02 05:00:00,969,2026-01-03 05:00:00
+ORD-1030,Customer 277,Muffin,Butter Cookie,Ube,Tacurong,Credit Card,2,308,2026-01-02 06:00:00,616,2026-01-04 06:00:00
+ORD-1031,Customer 161,Brownie,Blueberry Muffin,Vanilla,Davao,Credit Card,2,184,2026-01-02 07:00:00,368,2026-01-03 07:00:00
+ORD-1032,Customer 460,Muffin,Almond Croissant,Cheese,General Santos,GCash,7,220,2026-01-02 08:00:00,1540,2026-01-04 08:00:00
+ORD-1033,Customer 314,Croissant,Cheese Bread,Vanilla,General Santos,Bank Transfer,10,259,2026-01-02 09:00:00,2590,2026-01-03 09:00:00
+ORD-1034,Customer 22,Cookie,Butter Cookie,Ube,Koronadal,Credit Card,2,285,2026-01-02 10:00:00,570,2026-01-03 10:00:00
+ORD-1035,Customer 253,Muffin,Cheese Bread,Caramel,Cotabato,Credit Card,4,471,2026-01-02 11:00:00,1884,2026-01-03 11:00:00
+ORD-1036,Customer 748,Brownie,Chocolate Cake,Strawberry,Cotabato,Credit Card,2,470,2026-01-02 12:00:00,940,2026-01-03 12:00:00
+ORD-1037,Customer 857,Muffin,Cheese Bread,Caramel,Cotabato,GCash,6,235,2026-01-02 13:00:00,1410,2026-01-04 13:00:00
+ORD-1038,Customer 561,Muffin,Chocolate Cake,Strawberry,Davao,Bank Transfer,8,466,2026-01-02 14:00:00,3728,2026-01-04 14:00:00
+ORD-1039,Customer 475,Muffin,Chocolate Cake,Ube,Cotabato,Bank Transfer,10,413,2026-01-02 15:00:00,4130,2026-01-04 15:00:00
+ORD-1040,Customer 59,Bread,Cheese Bread,Caramel,General Santos,Bank Transfer,4,492,2026-01-02 16:00:00,1968,2026-01-05 16:00:00
+ORD-1041,Customer 511,Bread,Butter Cookie,Cheese,Davao,Bank Transfer,5,144,2026-01-02 17:00:00,720,2026-01-03 17:00:00
+ORD-1042,Customer 682,Cookie,Almond Croissant,Blueberry,Tacurong,Cash,4,427,2026-01-02 18:00:00,1708,2026-01-03 18:00:00
+ORD-1043,Customer 476,Cake,Blueberry Muffin,Cheese,Cotabato,Cash,3,60,2026-01-02 19:00:00,180,2026-01-04 19:00:00
+ORD-1044,Customer 700,Muffin,Blueberry Muffin,Vanilla,Cotabato,Bank Transfer,5,117,2026-01-02 20:00:00,585,2026-01-05 20:00:00
+ORD-1045,Customer 976,Croissant,Almond Croissant,Cheese,Tacurong,GCash,9,428,2026-01-02 21:00:00,3852,2026-01-03 21:00:00
+ORD-1046,Customer 783,Cake,Fudge Brownie,Ube,Cotabato,Cash,8,259,2026-01-02 22:00:00,2072,2026-01-04 22:00:00
+ORD-1047,Customer 190,Croissant,Fudge Brownie,Chocolate,Tacurong,Credit Card,8,245,2026-01-02 23:00:00,1960,2026-01-03 23:00:00
+ORD-1048,Customer 958,Cake,Chocolate Cake,Vanilla,Davao,Cash,8,418,2026-01-03 00:00:00,3344,2026-01-04 00:00:00
+ORD-1049,Customer 687,Cookie,Chocolate Cake,Caramel,General Santos,Credit Card,8,147,2026-01-03 01:00:00,1176,2026-01-05 01:00:00
+ORD-1050,Customer 958,Muffin,Butter Cookie,Vanilla,Tacurong,Bank Transfer,7,142,2026-01-03 02:00:00,994,2026-01-05 02:00:00
+ORD-1051,Customer 563,Muffin,Glazed Donut,Blueberry,Koronadal,Cash,8,71,2026-01-03 03:00:00,568,2026-01-04 03:00:00
+ORD-1052,Customer 876,Donut,Cheese Bread,Strawberry,Tacurong,GCash,8,499,2026-01-03 04:00:00,3992,2026-01-04 04:00:00
+ORD-1053,Customer 567,Croissant,Chocolate Cake,Caramel,Cotabato,Cash,8,221,2026-01-03 05:00:00,1768,2026-01-05 05:00:00
+ORD-1054,Customer 244,Cake,Blueberry Muffin,Vanilla,Davao,Cash,10,432,2026-01-03 06:00:00,4320,2026-01-04 06:00:00
+ORD-1055,Customer 832,Cake,Butter Cookie,Caramel,Davao,Cash,7,183,2026-01-03 07:00:00,1281,2026-01-04 07:00:00
+ORD-1056,Customer 505,Bread,Cheese Bread,Caramel,Tacurong,Bank Transfer,1,475,2026-01-03 08:00:00,475,2026-01-05 08:00:00
+ORD-1057,Customer 131,Donut,Butter Cookie,Caramel,General Santos,GCash,4,74,2026-01-03 09:00:00,296,2026-01-04 09:00:00
+ORD-1058,Customer 485,Brownie,Cheese Bread,Strawberry,Koronadal,Cash,4,234,2026-01-03 10:00:00,936,2026-01-04 10:00:00
+ORD-1059,Customer 819,Brownie,Cheese Bread,Ube,Davao,GCash,5,134,2026-01-03 11:00:00,670,2026-01-06 11:00:00
+ORD-1060,Customer 647,Bread,Almond Croissant,Cheese,Cotabato,Bank Transfer,10,104,2026-01-03 12:00:00,1040,2026-01-05 12:00:00
+ORD-1061,Customer 21,Bread,Chocolate Cake,Caramel,Cotabato,Credit Card,6,300,2026-01-03 13:00:00,1800,2026-01-06 13:00:00
+ORD-1062,Customer 841,Bread,Butter Cookie,Chocolate,General Santos,Cash,4,193,2026-01-03 14:00:00,772,2026-01-06 14:00:00
+ORD-1063,Customer 167,Croissant,Butter Cookie,Ube,Davao,GCash,2,400,2026-01-03 15:00:00,800,2026-01-06 15:00:00
+ORD-1064,Customer 274,Croissant,Almond Croissant,Blueberry,Tacurong,GCash,6,447,2026-01-03 16:00:00,2682,2026-01-04 16:00:00
+ORD-1065,Customer 388,Cookie,Blueberry Muffin,Strawberry,Cotabato,Bank Transfer,8,216,2026-01-03 17:00:00,1728,2026-01-04 17:00:00
+ORD-1066,Customer 601,Cookie,Blueberry Muffin,Vanilla,General Santos,Cash,8,461,2026-01-03 18:00:00,3688,2026-01-06 18:00:00
+ORD-1067,Customer 316,Bread,Fudge Brownie,Strawberry,Davao,Credit Card,7,273,2026-01-03 19:00:00,1911,2026-01-06 19:00:00
+ORD-1068,Customer 14,Donut,Chocolate Cake,Vanilla,Davao,GCash,6,269,2026-01-03 20:00:00,1614,2026-01-06 20:00:00
+ORD-1069,Customer 242,Cake,Chocolate Cake,Strawberry,Davao,Cash,2,228,2026-01-03 21:00:00,456,2026-01-04 21:00:00
+ORD-1070,Customer 777,Croissant,Glazed Donut,Vanilla,Davao,Credit Card,7,168,2026-01-03 22:00:00,1176,2026-01-06 22:00:00
+ORD-1071,Customer 346,Donut,Almond Croissant,Caramel,Davao,GCash,5,482,2026-01-03 23:00:00,2410,2026-01-06 23:00:00
+ORD-1072,Customer 565,Muffin,Blueberry Muffin,Cheese,Cotabato,GCash,6,314,2026-01-04 00:00:00,1884,2026-01-06 00:00:00
+ORD-1073,Customer 898,Croissant,Cheese Bread,Vanilla,General Santos,Credit Card,10,491,2026-01-04 01:00:00,4910,2026-01-06 01:00:00
+ORD-1074,Customer 340,Croissant,Butter Cookie,Vanilla,Davao,Credit Card,8,478,2026-01-04 02:00:00,3824,2026-01-05 02:00:00
+ORD-1075,Customer 92,Cookie,Chocolate Cake,Chocolate,Koronadal,Bank Transfer,8,199,2026-01-04 03:00:00,1592,2026-01-06 03:00:00
+ORD-1076,Customer 367,Cake,Butter Cookie,Vanilla,Koronadal,Cash,3,465,2026-01-04 04:00:00,1395,2026-01-06 04:00:00
+ORD-1077,Customer 956,Cake,Butter Cookie,Chocolate,General Santos,Cash,7,264,2026-01-04 05:00:00,1848,2026-01-06 05:00:00
+ORD-1078,Customer 455,Brownie,Glazed Donut,Blueberry,Tacurong,Bank Transfer,1,246,2026-01-04 06:00:00,246,2026-01-05 06:00:00
+ORD-1079,Customer 428,Brownie,Blueberry Muffin,Caramel,Tacurong,GCash,1,91,2026-01-04 07:00:00,91,2026-01-06 07:00:00
+ORD-1080,Customer 509,Brownie,Chocolate Cake,Chocolate,Tacurong,Credit Card,7,102,2026-01-04 08:00:00,714,2026-01-05 08:00:00
+ORD-1081,Customer 776,Brownie,Butter Cookie,Cheese,Koronadal,Credit Card,10,492,2026-01-04 09:00:00,4920,2026-01-07 09:00:00
+ORD-1082,Customer 943,Muffin,Chocolate Cake,Ube,Tacurong,Credit Card,9,379,2026-01-04 10:00:00,3411,2026-01-06 10:00:00
+ORD-1083,Customer 35,Muffin,Cheese Bread,Caramel,Cotabato,GCash,7,300,2026-01-04 11:00:00,2100,2026-01-05 11:00:00
+ORD-1084,Customer 206,Croissant,Glazed Donut,Chocolate,Davao,Credit Card,10,344,2026-01-04 12:00:00,3440,2026-01-06 12:00:00
+ORD-1085,Customer 81,Bread,Cheese Bread,Caramel,Koronadal,Credit Card,5,427,2026-01-04 13:00:00,2135,2026-01-07 13:00:00
+ORD-1086,Customer 932,Cookie,Chocolate Cake,Caramel,General Santos,Bank Transfer,8,320,2026-01-04 14:00:00,2560,2026-01-05 14:00:00
+ORD-1087,Customer 562,Cookie,Fudge Brownie,Caramel,General Santos,GCash,2,462,2026-01-04 15:00:00,924,2026-01-05 15:00:00
+ORD-1088,Customer 872,Brownie,Chocolate Cake,Blueberry,Davao,Cash,9,172,2026-01-04 16:00:00,1548,2026-01-05 16:00:00
+ORD-1089,Customer 388,Croissant,Blueberry Muffin,Cheese,Koronadal,Bank Transfer,6,416,2026-01-04 17:00:00,2496,2026-01-07 17:00:00
+ORD-1090,Customer 2,Donut,Butter Cookie,Strawberry,Tacurong,Bank Transfer,9,436,2026-01-04 18:00:00,3924,2026-01-07 18:00:00
+ORD-1091,Customer 390,Bread,Butter Cookie,Strawberry,Tacurong,Cash,2,388,2026-01-04 19:00:00,776,2026-01-07 19:00:00
+ORD-1092,Customer 566,Croissant,Cheese Bread,Chocolate,Cotabato,Bank Transfer,3,315,2026-01-04 20:00:00,945,2026-01-05 20:00:00
+ORD-1093,Customer 106,Bread,Glazed Donut,Caramel,Cotabato,GCash,8,397,2026-01-04 21:00:00,3176,2026-01-07 21:00:00
+ORD-1094,Customer 772,Bread,Fudge Brownie,Chocolate,Tacurong,Credit Card,1,78,2026-01-04 22:00:00,78,2026-01-06 22:00:00
+ORD-1095,Customer 822,Bread,Almond Croissant,Blueberry,General Santos,GCash,10,84,2026-01-04 23:00:00,840,2026-01-07 23:00:00
+ORD-1096,Customer 477,Croissant,Butter Cookie,Blueberry,General Santos,Cash,7,55,2026-01-05 00:00:00,385,2026-01-06 00:00:00
+ORD-1097,Customer 703,Brownie,Blueberry Muffin,Vanilla,Cotabato,Cash,7,445,2026-01-05 01:00:00,3115,2026-01-07 01:00:00
+ORD-1098,Customer 402,Cookie,Cheese Bread,Blueberry,Davao,Bank Transfer,1,160,2026-01-05 02:00:00,160,2026-01-08 02:00:00
+ORD-1099,Customer 730,Cookie,Cheese Bread,Vanilla,Tacurong,GCash,9,343,2026-01-05 03:00:00,3087,2026-01-07 03:00:00
+ORD-1100,Customer 556,Brownie,Almond Croissant,Cheese,Cotabato,GCash,8,126,2026-01-05 04:00:00,1008,2026-01-07 04:00:00
+ORD-1101,Customer 162,Bread,Blueberry Muffin,Chocolate,Cotabato,Cash,4,398,2026-01-05 05:00:00,1592,2026-01-06 05:00:00
+ORD-1102,Customer 202,Donut,Glazed Donut,Ube,Tacurong,GCash,10,196,2026-01-05 06:00:00,1960,2026-01-07 06:00:00
+ORD-1103,Customer 958,Cake,Blueberry Muffin,Cheese,Tacurong,Cash,5,116,2026-01-05 07:00:00,580,2026-01-07 07:00:00
+ORD-1104,Customer 996,Croissant,Glazed Donut,Blueberry,General Santos,GCash,2,441,2026-01-05 08:00:00,882,2026-01-06 08:00:00
+ORD-1105,Customer 270,Cake,Blueberry Muffin,Cheese,Davao,GCash,9,57,2026-01-05 09:00:00,513,2026-01-06 09:00:00
+ORD-1106,Customer 863,Brownie,Blueberry Muffin,Cheese,Davao,GCash,6,171,2026-01-05 10:00:00,1026,2026-01-06 10:00:00
+ORD-1107,Customer 816,Donut,Chocolate Cake,Cheese,Tacurong,Cash,3,389,2026-01-05 11:00:00,1167,2026-01-07 11:00:00
+ORD-1108,Customer 271,Croissant,Cheese Bread,Blueberry,Koronadal,Bank Transfer,7,224,2026-01-05 12:00:00,1568,2026-01-07 12:00:00
+ORD-1109,Customer 456,Brownie,Blueberry Muffin,Ube,Cotabato,GCash,9,437,2026-01-05 13:00:00,3933,2026-01-07 13:00:00
+ORD-1110,Customer 462,Bread,Almond Croissant,Caramel,Cotabato,Cash,3,228,2026-01-05 14:00:00,684,2026-01-06 14:00:00
+ORD-1111,Customer 727,Cookie,Blueberry Muffin,Cheese,Tacurong,Cash,2,134,2026-01-05 15:00:00,268,2026-01-08 15:00:00
+ORD-1112,Customer 252,Cake,Butter Cookie,Vanilla,Koronadal,GCash,7,500,2026-01-05 16:00:00,3500,2026-01-07 16:00:00
+ORD-1113,Customer 702,Muffin,Cheese Bread,Blueberry,General Santos,GCash,7,94,2026-01-05 17:00:00,658,2026-01-08 17:00:00
+ORD-1114,Customer 296,Muffin,Butter Cookie,Cheese,Tacurong,Bank Transfer,4,185,2026-01-05 18:00:00,740,2026-01-06 18:00:00
+ORD-1115,Customer 725,Donut,Cheese Bread,Ube,Tacurong,Cash,9,392,2026-01-05 19:00:00,3528,2026-01-07 19:00:00
+ORD-1116,Customer 720,Bread,Butter Cookie,Caramel,Cotabato,Cash,8,65,2026-01-05 20:00:00,520,2026-01-08 20:00:00
+ORD-1117,Customer 749,Cake,Blueberry Muffin,Blueberry,Tacurong,Credit Card,1,382,2026-01-05 21:00:00,382,2026-01-07 21:00:00
+ORD-1118,Customer 338,Bread,Blueberry Muffin,Strawberry,Tacurong,Cash,1,244,2026-01-05 22:00:00,244,2026-01-07 22:00:00
+ORD-1119,Customer 879,Cake,Chocolate Cake,Caramel,Tacurong,Bank Transfer,5,58,2026-01-05 23:00:00,290,2026-01-07 23:00:00
+ORD-1120,Customer 53,Donut,Almond Croissant,Vanilla,Cotabato,Credit Card,6,365,2026-01-06 00:00:00,2190,2026-01-09 00:00:00
+ORD-1121,Customer 792,Donut,Butter Cookie,Cheese,General Santos,Credit Card,3,383,2026-01-06 01:00:00,1149,2026-01-07 01:00:00
+ORD-1122,Customer 922,Muffin,Glazed Donut,Ube,General Santos,Credit Card,9,382,2026-01-06 02:00:00,3438,2026-01-08 02:00:00
+ORD-1123,Customer 217,Bread,Chocolate Cake,Strawberry,Tacurong,GCash,10,376,2026-01-06 03:00:00,3760,2026-01-07 03:00:00
+ORD-1124,Customer 764,Croissant,Butter Cookie,Ube,Cotabato,GCash,6,64,2026-01-06 04:00:00,384,2026-01-07 04:00:00
+ORD-1125,Customer 188,Muffin,Butter Cookie,Strawberry,General Santos,Cash,4,376,2026-01-06 05:00:00,1504,2026-01-09 05:00:00
+ORD-1126,Customer 380,Bread,Chocolate Cake,Blueberry,General Santos,Credit Card,7,151,2026-01-06 06:00:00,1057,2026-01-09 06:00:00
+ORD-1127,Customer 493,Muffin,Blueberry Muffin,Strawberry,General Santos,Bank Transfer,8,275,2026-01-06 07:00:00,2200,2026-01-07 07:00:00
+ORD-1128,Customer 41,Croissant,Butter Cookie,Vanilla,Cotabato,GCash,9,474,2026-01-06 08:00:00,4266,2026-01-08 08:00:00
+ORD-1129,Customer 157,Cookie,Blueberry Muffin,Vanilla,Cotabato,Bank Transfer,6,327,2026-01-06 09:00:00,1962,2026-01-09 09:00:00
+ORD-1130,Customer 15,Cookie,Chocolate Cake,Chocolate,Tacurong,Bank Transfer,6,457,2026-01-06 10:00:00,2742,2026-01-08 10:00:00
+ORD-1131,Customer 813,Cookie,Blueberry Muffin,Vanilla,Davao,GCash,8,162,2026-01-06 11:00:00,1296,2026-01-08 11:00:00
+ORD-1132,Customer 65,Cookie,Cheese Bread,Caramel,General Santos,GCash,5,477,2026-01-06 12:00:00,2385,2026-01-08 12:00:00
+ORD-1133,Customer 857,Brownie,Glazed Donut,Strawberry,Davao,GCash,3,50,2026-01-06 13:00:00,150,2026-01-07 13:00:00
+ORD-1134,Customer 839,Cake,Fudge Brownie,Vanilla,Cotabato,GCash,3,315,2026-01-06 14:00:00,945,2026-01-08 14:00:00
+ORD-1135,Customer 521,Brownie,Butter Cookie,Blueberry,Cotabato,Credit Card,6,257,2026-01-06 15:00:00,1542,2026-01-07 15:00:00
+ORD-1136,Customer 344,Brownie,Almond Croissant,Ube,Cotabato,Credit Card,2,159,2026-01-06 16:00:00,318,2026-01-07 16:00:00
+ORD-1137,Customer 129,Brownie,Glazed Donut,Ube,Davao,Credit Card,6,249,2026-01-06 17:00:00,1494,2026-01-08 17:00:00
+ORD-1138,Customer 648,Cookie,Fudge Brownie,Chocolate,Cotabato,Credit Card,6,489,2026-01-06 18:00:00,2934,2026-01-08 18:00:00
+ORD-1139,Customer 472,Croissant,Blueberry Muffin,Ube,Tacurong,Cash,8,418,2026-01-06 19:00:00,3344,2026-01-08 19:00:00
+ORD-1140,Customer 63,Donut,Butter Cookie,Strawberry,Cotabato,Credit Card,7,355,2026-01-06 20:00:00,2485,2026-01-08 20:00:00
+ORD-1141,Customer 139,Donut,Blueberry Muffin,Chocolate,Koronadal,GCash,8,61,2026-01-06 21:00:00,488,2026-01-07 21:00:00
+ORD-1142,Customer 499,Cake,Cheese Bread,Strawberry,Davao,Bank Transfer,9,394,2026-01-06 22:00:00,3546,2026-01-08 22:00:00
+ORD-1143,Customer 593,Cookie,Chocolate Cake,Blueberry,Koronadal,Credit Card,6,237,2026-01-06 23:00:00,1422,2026-01-08 23:00:00
+ORD-1144,Customer 392,Cookie,Butter Cookie,Chocolate,Cotabato,Cash,3,203,2026-01-07 00:00:00,609,2026-01-08 00:00:00
+ORD-1145,Customer 675,Cookie,Fudge Brownie,Cheese,Tacurong,GCash,10,417,2026-01-07 01:00:00,4170,2026-01-10 01:00:00
+ORD-1146,Customer 419,Muffin,Fudge Brownie,Caramel,General Santos,Bank Transfer,3,383,2026-01-07 02:00:00,1149,2026-01-10 02:00:00
+ORD-1147,Customer 289,Bread,Cheese Bread,Caramel,Cotabato,Bank Transfer,1,474,2026-01-07 03:00:00,474,2026-01-08 03:00:00
+ORD-1148,Customer 379,Muffin,Cheese Bread,Strawberry,Tacurong,Credit Card,5,469,2026-01-07 04:00:00,2345,2026-01-10 04:00:00
+ORD-1149,Customer 773,Bread,Butter Cookie,Ube,Davao,Bank Transfer,4,426,2026-01-07 05:00:00,1704,2026-01-08 05:00:00
+ORD-1150,Customer 490,Cookie,Blueberry Muffin,Cheese,Koronadal,Credit Card,9,328,2026-01-07 06:00:00,2952,2026-01-09 06:00:00
+ORD-1151,Customer 231,Cookie,Almond Croissant,Chocolate,Koronadal,Credit Card,9,220,2026-01-07 07:00:00,1980,2026-01-09 07:00:00
+ORD-1152,Customer 41,Muffin,Fudge Brownie,Cheese,Koronadal,GCash,5,183,2026-01-07 08:00:00,915,2026-01-10 08:00:00
+ORD-1153,Customer 28,Muffin,Fudge Brownie,Cheese,Davao,GCash,10,476,2026-01-07 09:00:00,4760,2026-01-09 09:00:00
+ORD-1154,Customer 135,Bread,Cheese Bread,Ube,Tacurong,Cash,4,74,2026-01-07 10:00:00,296,2026-01-10 10:00:00
+ORD-1155,Customer 201,Donut,Glazed Donut,Chocolate,Davao,GCash,7,67,2026-01-07 11:00:00,469,2026-01-10 11:00:00
+ORD-1156,Customer 840,Bread,Cheese Bread,Blueberry,Koronadal,GCash,6,239,2026-01-07 12:00:00,1434,2026-01-09 12:00:00
+ORD-1157,Customer 780,Muffin,Almond Croissant,Ube,Cotabato,Credit Card,4,190,2026-01-07 13:00:00,760,2026-01-09 13:00:00
+ORD-1158,Customer 930,Croissant,Blueberry Muffin,Cheese,General Santos,GCash,10,92,2026-01-07 14:00:00,920,2026-01-10 14:00:00
+ORD-1159,Customer 33,Muffin,Blueberry Muffin,Cheese,Davao,Credit Card,2,383,2026-01-07 15:00:00,766,2026-01-09 15:00:00
+ORD-1160,Customer 48,Croissant,Glazed Donut,Blueberry,Davao,Credit Card,1,333,2026-01-07 16:00:00,333,2026-01-08 16:00:00
+ORD-1161,Customer 503,Cake,Fudge Brownie,Cheese,Tacurong,GCash,4,195,2026-01-07 17:00:00,780,2026-01-09 17:00:00
+ORD-1162,Customer 407,Muffin,Cheese Bread,Cheese,Tacurong,Cash,4,364,2026-01-07 18:00:00,1456,2026-01-09 18:00:00
+ORD-1163,Customer 574,Cake,Blueberry Muffin,Cheese,Davao,Cash,1,493,2026-01-07 19:00:00,493,2026-01-08 19:00:00
+ORD-1164,Customer 728,Donut,Almond Croissant,Caramel,Koronadal,Bank Transfer,6,368,2026-01-07 20:00:00,2208,2026-01-09 20:00:00
+ORD-1165,Customer 805,Bread,Butter Cookie,Ube,General Santos,Bank Transfer,4,490,2026-01-07 21:00:00,1960,2026-01-09 21:00:00
+ORD-1166,Customer 99,Croissant,Chocolate Cake,Vanilla,Tacurong,GCash,1,141,2026-01-07 22:00:00,141,2026-01-10 22:00:00
+ORD-1167,Customer 684,Bread,Chocolate Cake,Ube,Koronadal,Cash,1,228,2026-01-07 23:00:00,228,2026-01-09 23:00:00
+ORD-1168,Customer 872,Cake,Chocolate Cake,Blueberry,Cotabato,Credit Card,1,105,2026-01-08 00:00:00,105,2026-01-10 00:00:00
+ORD-1169,Customer 726,Croissant,Fudge Brownie,Cheese,Tacurong,Bank Transfer,8,204,2026-01-08 01:00:00,1632,2026-01-09 01:00:00
+ORD-1170,Customer 987,Bread,Cheese Bread,Ube,Koronadal,Credit Card,10,209,2026-01-08 02:00:00,2090,2026-01-11 02:00:00
+ORD-1171,Customer 547,Muffin,Glazed Donut,Caramel,Koronadal,Bank Transfer,8,160,2026-01-08 03:00:00,1280,2026-01-11 03:00:00
+ORD-1172,Customer 961,Cookie,Blueberry Muffin,Blueberry,General Santos,GCash,2,186,2026-01-08 04:00:00,372,2026-01-11 04:00:00
+ORD-1173,Customer 739,Cake,Butter Cookie,Strawberry,General Santos,Cash,7,281,2026-01-08 05:00:00,1967,2026-01-10 05:00:00
+ORD-1174,Customer 613,Bread,Almond Croissant,Ube,Cotabato,Bank Transfer,8,269,2026-01-08 06:00:00,2152,2026-01-11 06:00:00
+ORD-1175,Customer 943,Cake,Butter Cookie,Strawberry,Koronadal,Cash,8,117,2026-01-08 07:00:00,936,2026-01-09 07:00:00
+ORD-1176,Customer 462,Brownie,Almond Croissant,Cheese,Koronadal,Credit Card,10,351,2026-01-08 08:00:00,3510,2026-01-11 08:00:00
+ORD-1177,Customer 643,Cake,Fudge Brownie,Caramel,General Santos,GCash,7,298,2026-01-08 09:00:00,2086,2026-01-09 09:00:00
+ORD-1178,Customer 769,Croissant,Cheese Bread,Caramel,Tacurong,Cash,5,372,2026-01-08 10:00:00,1860,2026-01-11 10:00:00
+ORD-1179,Customer 5,Brownie,Chocolate Cake,Ube,Tacurong,GCash,1,459,2026-01-08 11:00:00,459,2026-01-11 11:00:00
+ORD-1180,Customer 218,Croissant,Cheese Bread,Blueberry,Davao,Cash,9,441,2026-01-08 12:00:00,3969,2026-01-09 12:00:00
+ORD-1181,Customer 503,Cookie,Fudge Brownie,Blueberry,General Santos,Credit Card,7,55,2026-01-08 13:00:00,385,2026-01-11 13:00:00
+ORD-1182,Customer 767,Brownie,Glazed Donut,Caramel,Davao,Credit Card,2,329,2026-01-08 14:00:00,658,2026-01-11 14:00:00
+ORD-1183,Customer 398,Muffin,Glazed Donut,Blueberry,General Santos,GCash,6,481,2026-01-08 15:00:00,2886,2026-01-11 15:00:00
+ORD-1184,Customer 871,Cake,Fudge Brownie,Caramel,Cotabato,Credit Card,2,143,2026-01-08 16:00:00,286,2026-01-10 16:00:00
+ORD-1185,Customer 795,Bread,Almond Croissant,Ube,Koronadal,Bank Transfer,1,478,2026-01-08 17:00:00,478,2026-01-09 17:00:00
+ORD-1186,Customer 393,Donut,Blueberry Muffin,Vanilla,Cotabato,Cash,7,318,2026-01-08 18:00:00,2226,2026-01-11 18:00:00
+ORD-1187,Customer 207,Cake,Blueberry Muffin,Caramel,General Santos,Credit Card,2,246,2026-01-08 19:00:00,492,2026-01-09 19:00:00
+ORD-1188,Customer 15,Cake,Almond Croissant,Strawberry,Koronadal,Bank Transfer,2,74,2026-01-08 20:00:00,148,2026-01-09 20:00:00
+ORD-1189,Customer 858,Cookie,Glazed Donut,Blueberry,Tacurong,GCash,5,197,2026-01-08 21:00:00,985,2026-01-09 21:00:00
+ORD-1190,Customer 554,Muffin,Glazed Donut,Caramel,Tacurong,Bank Transfer,5,167,2026-01-08 22:00:00,835,2026-01-11 22:00:00
+ORD-1191,Customer 892,Donut,Glazed Donut,Caramel,Davao,GCash,7,387,2026-01-08 23:00:00,2709,2026-01-11 23:00:00
+ORD-1192,Customer 461,Brownie,Cheese Bread,Ube,General Santos,GCash,1,416,2026-01-09 00:00:00,416,2026-01-10 00:00:00
+ORD-1193,Customer 691,Brownie,Glazed Donut,Blueberry,General Santos,Cash,8,387,2026-01-09 01:00:00,3096,2026-01-11 01:00:00
+ORD-1194,Customer 575,Brownie,Butter Cookie,Vanilla,Tacurong,Cash,3,115,2026-01-09 02:00:00,345,2026-01-10 02:00:00
+ORD-1195,Customer 864,Croissant,Chocolate Cake,Ube,Cotabato,Bank Transfer,4,350,2026-01-09 03:00:00,1400,2026-01-11 03:00:00
+ORD-1196,Customer 743,Croissant,Glazed Donut,Vanilla,Koronadal,Cash,9,419,2026-01-09 04:00:00,3771,2026-01-10 04:00:00
+ORD-1197,Customer 241,Bread,Almond Croissant,Ube,Cotabato,Cash,4,224,2026-01-09 05:00:00,896,2026-01-10 05:00:00
+ORD-1198,Customer 564,Donut,Chocolate Cake,Blueberry,Cotabato,Cash,10,368,2026-01-09 06:00:00,3680,2026-01-10 06:00:00
+ORD-1199,Customer 96,Brownie,Cheese Bread,Chocolate,Tacurong,Bank Transfer,5,125,2026-01-09 07:00:00,625,2026-01-12 07:00:00
+ORD-1200,Customer 900,Croissant,Almond Croissant,Blueberry,Tacurong,Credit Card,7,163,2026-01-09 08:00:00,1141,2026-01-11 08:00:00
+ORD-1201,Customer 734,Bread,Chocolate Cake,Blueberry,Tacurong,Cash,4,160,2026-01-09 09:00:00,640,2026-01-11 09:00:00
+ORD-1202,Customer 485,Muffin,Almond Croissant,Vanilla,Davao,Cash,1,298,2026-01-09 10:00:00,298,2026-01-10 10:00:00
+ORD-1203,Customer 407,Bread,Cheese Bread,Vanilla,Cotabato,Bank Transfer,9,488,2026-01-09 11:00:00,4392,2026-01-12 11:00:00
+ORD-1204,Customer 231,Croissant,Butter Cookie,Blueberry,General Santos,Credit Card,4,252,2026-01-09 12:00:00,1008,2026-01-12 12:00:00
+ORD-1205,Customer 749,Cookie,Cheese Bread,Blueberry,Koronadal,Cash,9,196,2026-01-09 13:00:00,1764,2026-01-11 13:00:00
+ORD-1206,Customer 655,Cookie,Cheese Bread,Blueberry,Davao,GCash,6,84,2026-01-09 14:00:00,504,2026-01-12 14:00:00
+ORD-1207,Customer 171,Brownie,Almond Croissant,Vanilla,General Santos,Bank Transfer,1,358,2026-01-09 15:00:00,358,2026-01-11 15:00:00
+ORD-1208,Customer 541,Cookie,Fudge Brownie,Blueberry,Cotabato,Cash,3,75,2026-01-09 16:00:00,225,2026-01-11 16:00:00
+ORD-1209,Customer 36,Brownie,Blueberry Muffin,Blueberry,Tacurong,Cash,2,287,2026-01-09 17:00:00,574,2026-01-11 17:00:00
+ORD-1210,Customer 525,Brownie,Glazed Donut,Cheese,Cotabato,GCash,9,63,2026-01-09 18:00:00,567,2026-01-12 18:00:00
+ORD-1211,Customer 160,Croissant,Glazed Donut,Chocolate,Koronadal,GCash,1,423,2026-01-09 19:00:00,423,2026-01-11 19:00:00
+ORD-1212,Customer 839,Cookie,Butter Cookie,Strawberry,Davao,Bank Transfer,9,94,2026-01-09 20:00:00,846,2026-01-11 20:00:00
+ORD-1213,Customer 699,Brownie,Butter Cookie,Chocolate,Davao,Bank Transfer,9,477,2026-01-09 21:00:00,4293,2026-01-10 21:00:00
+ORD-1214,Customer 243,Donut,Glazed Donut,Cheese,Koronadal,GCash,8,265,2026-01-09 22:00:00,2120,2026-01-11 22:00:00
+ORD-1215,Customer 86,Muffin,Blueberry Muffin,Strawberry,General Santos,Bank Transfer,8,282,2026-01-09 23:00:00,2256,2026-01-11 23:00:00
+ORD-1216,Customer 796,Bread,Glazed Donut,Ube,General Santos,GCash,1,242,2026-01-10 00:00:00,242,2026-01-11 00:00:00
+ORD-1217,Customer 578,Bread,Fudge Brownie,Blueberry,Davao,Cash,8,100,2026-01-10 01:00:00,800,2026-01-11 01:00:00
+ORD-1218,Customer 682,Croissant,Blueberry Muffin,Cheese,Davao,GCash,10,476,2026-01-10 02:00:00,4760,2026-01-13 02:00:00
+ORD-1219,Customer 557,Cookie,Butter Cookie,Ube,Tacurong,GCash,3,424,2026-01-10 03:00:00,1272,2026-01-12 03:00:00
+ORD-1220,Customer 574,Cookie,Chocolate Cake,Blueberry,General Santos,Credit Card,7,263,2026-01-10 04:00:00,1841,2026-01-13 04:00:00
+ORD-1221,Customer 953,Brownie,Almond Croissant,Vanilla,Koronadal,GCash,1,200,2026-01-10 05:00:00,200,2026-01-13 05:00:00
+ORD-1222,Customer 646,Cake,Fudge Brownie,Caramel,General Santos,GCash,1,489,2026-01-10 06:00:00,489,2026-01-11 06:00:00
+ORD-1223,Customer 796,Brownie,Fudge Brownie,Cheese,Tacurong,Credit Card,10,324,2026-01-10 07:00:00,3240,2026-01-13 07:00:00
+ORD-1224,Customer 28,Muffin,Butter Cookie,Vanilla,Davao,Bank Transfer,5,387,2026-01-10 08:00:00,1935,2026-01-12 08:00:00
+ORD-1225,Customer 620,Donut,Butter Cookie,Cheese,Davao,Credit Card,5,125,2026-01-10 09:00:00,625,2026-01-11 09:00:00
+ORD-1226,Customer 556,Bread,Cheese Bread,Cheese,Tacurong,Cash,8,488,2026-01-10 10:00:00,3904,2026-01-12 10:00:00
+ORD-1227,Customer 340,Brownie,Fudge Brownie,Vanilla,Koronadal,Credit Card,7,269,2026-01-10 11:00:00,1883,2026-01-12 11:00:00
+ORD-1228,Customer 798,Cake,Cheese Bread,Strawberry,Davao,Cash,8,397,2026-01-10 12:00:00,3176,2026-01-11 12:00:00
+ORD-1229,Customer 958,Cake,Cheese Bread,Chocolate,Cotabato,Bank Transfer,6,493,2026-01-10 13:00:00,2958,2026-01-12 13:00:00
+ORD-1230,Customer 331,Brownie,Almond Croissant,Blueberry,Davao,Credit Card,6,236,2026-01-10 14:00:00,1416,2026-01-11 14:00:00
+ORD-1231,Customer 640,Croissant,Cheese Bread,Cheese,Cotabato,Credit Card,2,338,2026-01-10 15:00:00,676,2026-01-12 15:00:00
+ORD-1232,Customer 506,Bread,Blueberry Muffin,Blueberry,Tacurong,Bank Transfer,6,452,2026-01-10 16:00:00,2712,2026-01-11 16:00:00
+ORD-1233,Customer 348,Croissant,Glazed Donut,Caramel,Tacurong,Cash,5,77,2026-01-10 17:00:00,385,2026-01-13 17:00:00
+ORD-1234,Customer 473,Donut,Chocolate Cake,Vanilla,Davao,Credit Card,3,428,2026-01-10 18:00:00,1284,2026-01-12 18:00:00
+ORD-1235,Customer 231,Cake,Butter Cookie,Blueberry,General Santos,Cash,6,229,2026-01-10 19:00:00,1374,2026-01-11 19:00:00
+ORD-1236,Customer 190,Cake,Blueberry Muffin,Vanilla,Cotabato,Credit Card,8,302,2026-01-10 20:00:00,2416,2026-01-12 20:00:00
+ORD-1237,Customer 225,Muffin,Chocolate Cake,Blueberry,Koronadal,GCash,9,175,2026-01-10 21:00:00,1575,2026-01-12 21:00:00
+ORD-1238,Customer 385,Donut,Fudge Brownie,Chocolate,Davao,Credit Card,1,226,2026-01-10 22:00:00,226,2026-01-12 22:00:00
+ORD-1239,Customer 377,Cake,Fudge Brownie,Chocolate,Koronadal,Bank Transfer,3,86,2026-01-10 23:00:00,258,2026-01-11 23:00:00
+ORD-1240,Customer 283,Donut,Fudge Brownie,Chocolate,Davao,Bank Transfer,3,459,2026-01-11 00:00:00,1377,2026-01-14 00:00:00
+ORD-1241,Customer 958,Bread,Blueberry Muffin,Chocolate,General Santos,Cash,8,148,2026-01-11 01:00:00,1184,2026-01-14 01:00:00
+ORD-1242,Customer 633,Cookie,Blueberry Muffin,Chocolate,General Santos,Credit Card,1,147,2026-01-11 02:00:00,147,2026-01-14 02:00:00
+ORD-1243,Customer 628,Cake,Butter Cookie,Chocolate,General Santos,Cash,5,176,2026-01-11 03:00:00,880,2026-01-12 03:00:00
+ORD-1244,Customer 973,Muffin,Glazed Donut,Vanilla,General Santos,Cash,3,217,2026-01-11 04:00:00,651,2026-01-14 04:00:00
+ORD-1245,Customer 745,Bread,Cheese Bread,Cheese,Tacurong,GCash,2,129,2026-01-11 05:00:00,258,2026-01-12 05:00:00
+ORD-1246,Customer 259,Brownie,Fudge Brownie,Blueberry,Tacurong,GCash,8,343,2026-01-11 06:00:00,2744,2026-01-13 06:00:00
+ORD-1247,Customer 359,Donut,Almond Croissant,Chocolate,Cotabato,Bank Transfer,3,382,2026-01-11 07:00:00,1146,2026-01-13 07:00:00
+ORD-1248,Customer 710,Brownie,Glazed Donut,Vanilla,Koronadal,Cash,7,175,2026-01-11 08:00:00,1225,2026-01-14 08:00:00
+ORD-1249,Customer 456,Croissant,Almond Croissant,Vanilla,Davao,Bank Transfer,1,392,2026-01-11 09:00:00,392,2026-01-12 09:00:00
+ORD-1250,Customer 411,Bread,Butter Cookie,Vanilla,Davao,Credit Card,6,359,2026-01-11 10:00:00,2154,2026-01-13 10:00:00
+ORD-1251,Customer 649,Brownie,Butter Cookie,Cheese,Tacurong,Cash,3,199,2026-01-11 11:00:00,597,2026-01-12 11:00:00
+ORD-1252,Customer 318,Cake,Butter Cookie,Blueberry,Davao,Cash,8,65,2026-01-11 12:00:00,520,2026-01-12 12:00:00
+ORD-1253,Customer 677,Donut,Chocolate Cake,Cheese,Tacurong,Credit Card,6,77,2026-01-11 13:00:00,462,2026-01-13 13:00:00
+ORD-1254,Customer 225,Cookie,Almond Croissant,Strawberry,Cotabato,Credit Card,2,468,2026-01-11 14:00:00,936,2026-01-12 14:00:00
+ORD-1255,Customer 819,Bread,Glazed Donut,Ube,Koronadal,Bank Transfer,6,493,2026-01-11 15:00:00,2958,2026-01-13 15:00:00
+ORD-1256,Customer 234,Cake,Glazed Donut,Vanilla,Cotabato,Bank Transfer,7,222,2026-01-11 16:00:00,1554,2026-01-13 16:00:00
+ORD-1257,Customer 684,Muffin,Blueberry Muffin,Strawberry,General Santos,Credit Card,5,95,2026-01-11 17:00:00,475,2026-01-13 17:00:00
+ORD-1258,Customer 664,Croissant,Blueberry Muffin,Caramel,General Santos,Bank Transfer,3,377,2026-01-11 18:00:00,1131,2026-01-12 18:00:00
+ORD-1259,Customer 975,Donut,Fudge Brownie,Chocolate,General Santos,Credit Card,4,285,2026-01-11 19:00:00,1140,2026-01-13 19:00:00
+ORD-1260,Customer 827,Bread,Blueberry Muffin,Ube,Cotabato,Cash,4,488,2026-01-11 20:00:00,1952,2026-01-12 20:00:00
+ORD-1261,Customer 374,Bread,Butter Cookie,Chocolate,Davao,Cash,6,263,2026-01-11 21:00:00,1578,2026-01-13 21:00:00
+ORD-1262,Customer 672,Cookie,Glazed Donut,Cheese,Koronadal,GCash,10,134,2026-01-11 22:00:00,1340,2026-01-13 22:00:00
+ORD-1263,Customer 608,Cookie,Almond Croissant,Ube,General Santos,Cash,1,331,2026-01-11 23:00:00,331,2026-01-14 23:00:00
+ORD-1264,Customer 472,Muffin,Butter Cookie,Blueberry,General Santos,Credit Card,4,281,2026-01-12 00:00:00,1124,2026-01-15 00:00:00
+ORD-1265,Customer 233,Croissant,Chocolate Cake,Strawberry,General Santos,Bank Transfer,10,134,2026-01-12 01:00:00,1340,2026-01-15 01:00:00
+ORD-1266,Customer 692,Muffin,Blueberry Muffin,Blueberry,Koronadal,GCash,4,458,2026-01-12 02:00:00,1832,2026-01-13 02:00:00
+ORD-1267,Customer 113,Cake,Butter Cookie,Cheese,General Santos,Bank Transfer,10,114,2026-01-12 03:00:00,1140,2026-01-13 03:00:00
+ORD-1268,Customer 830,Cake,Butter Cookie,Chocolate,Koronadal,Credit Card,1,183,2026-01-12 04:00:00,183,2026-01-14 04:00:00
+ORD-1269,Customer 497,Muffin,Chocolate Cake,Ube,General Santos,Cash,9,200,2026-01-12 05:00:00,1800,2026-01-14 05:00:00
+ORD-1270,Customer 442,Croissant,Cheese Bread,Blueberry,Cotabato,GCash,4,164,2026-01-12 06:00:00,656,2026-01-14 06:00:00
+ORD-1271,Customer 564,Muffin,Glazed Donut,Blueberry,Cotabato,Credit Card,7,113,2026-01-12 07:00:00,791,2026-01-14 07:00:00
+ORD-1272,Customer 268,Croissant,Almond Croissant,Chocolate,Koronadal,GCash,3,392,2026-01-12 08:00:00,1176,2026-01-13 08:00:00
+ORD-1273,Customer 510,Croissant,Fudge Brownie,Ube,Cotabato,GCash,10,476,2026-01-12 09:00:00,4760,2026-01-14 09:00:00
+ORD-1274,Customer 807,Brownie,Cheese Bread,Strawberry,Koronadal,Cash,3,412,2026-01-12 10:00:00,1236,2026-01-14 10:00:00
+ORD-1275,Customer 386,Donut,Blueberry Muffin,Chocolate,Cotabato,Credit Card,8,456,2026-01-12 11:00:00,3648,2026-01-15 11:00:00
+ORD-1276,Customer 387,Croissant,Butter Cookie,Blueberry,Cotabato,Bank Transfer,8,401,2026-01-12 12:00:00,3208,2026-01-14 12:00:00
+ORD-1277,Customer 113,Cookie,Chocolate Cake,Strawberry,Koronadal,GCash,1,207,2026-01-12 13:00:00,207,2026-01-14 13:00:00
+ORD-1278,Customer 613,Croissant,Chocolate Cake,Strawberry,Davao,GCash,10,126,2026-01-12 14:00:00,1260,2026-01-14 14:00:00
+ORD-1279,Customer 625,Croissant,Glazed Donut,Chocolate,Cotabato,Bank Transfer,2,195,2026-01-12 15:00:00,390,2026-01-13 15:00:00
+ORD-1280,Customer 952,Croissant,Cheese Bread,Blueberry,General Santos,Credit Card,8,392,2026-01-12 16:00:00,3136,2026-01-15 16:00:00
+ORD-1281,Customer 81,Brownie,Fudge Brownie,Cheese,Davao,GCash,1,274,2026-01-12 17:00:00,274,2026-01-14 17:00:00
+ORD-1282,Customer 699,Brownie,Glazed Donut,Blueberry,Koronadal,GCash,8,454,2026-01-12 18:00:00,3632,2026-01-14 18:00:00
+ORD-1283,Customer 113,Cake,Butter Cookie,Vanilla,Davao,GCash,8,362,2026-01-12 19:00:00,2896,2026-01-15 19:00:00
+ORD-1284,Customer 2,Brownie,Glazed Donut,Ube,Tacurong,Credit Card,2,152,2026-01-12 20:00:00,304,2026-01-14 20:00:00
+ORD-1285,Customer 642,Cookie,Almond Croissant,Caramel,Tacurong,Credit Card,4,456,2026-01-12 21:00:00,1824,2026-01-13 21:00:00
+ORD-1286,Customer 220,Cookie,Chocolate Cake,Cheese,Cotabato,Bank Transfer,6,396,2026-01-12 22:00:00,2376,2026-01-14 22:00:00
+ORD-1287,Customer 566,Brownie,Chocolate Cake,Strawberry,Cotabato,Credit Card,9,350,2026-01-12 23:00:00,3150,2026-01-13 23:00:00
+ORD-1288,Customer 855,Muffin,Blueberry Muffin,Cheese,General Santos,Credit Card,8,477,2026-01-13 00:00:00,3816,2026-01-14 00:00:00
+ORD-1289,Customer 997,Donut,Blueberry Muffin,Ube,Davao,Cash,8,137,2026-01-13 01:00:00,1096,2026-01-15 01:00:00
+ORD-1290,Customer 736,Brownie,Fudge Brownie,Strawberry,Tacurong,Bank Transfer,7,420,2026-01-13 02:00:00,2940,2026-01-16 02:00:00
+ORD-1291,Customer 225,Croissant,Butter Cookie,Ube,Cotabato,GCash,9,352,2026-01-13 03:00:00,3168,2026-01-14 03:00:00
+ORD-1292,Customer 385,Bread,Almond Croissant,Strawberry,Davao,Credit Card,2,217,2026-01-13 04:00:00,434,2026-01-16 04:00:00
+ORD-1293,Customer 403,Donut,Cheese Bread,Cheese,Cotabato,GCash,3,484,2026-01-13 05:00:00,1452,2026-01-15 05:00:00
+ORD-1294,Customer 638,Donut,Glazed Donut,Strawberry,Cotabato,GCash,10,219,2026-01-13 06:00:00,2190,2026-01-14 06:00:00
+ORD-1295,Customer 130,Cookie,Fudge Brownie,Strawberry,Tacurong,Cash,8,184,2026-01-13 07:00:00,1472,2026-01-15 07:00:00
+ORD-1296,Customer 53,Donut,Butter Cookie,Vanilla,Tacurong,Credit Card,6,99,2026-01-13 08:00:00,594,2026-01-16 08:00:00
+ORD-1297,Customer 684,Brownie,Blueberry Muffin,Blueberry,Cotabato,Bank Transfer,10,481,2026-01-13 09:00:00,4810,2026-01-15 09:00:00
+ORD-1298,Customer 730,Croissant,Glazed Donut,Blueberry,Koronadal,Credit Card,9,389,2026-01-13 10:00:00,3501,2026-01-15 10:00:00
+ORD-1299,Customer 672,Croissant,Blueberry Muffin,Caramel,Cotabato,GCash,10,396,2026-01-13 11:00:00,3960,2026-01-14 11:00:00
+ORD-1300,Customer 710,Cake,Glazed Donut,Caramel,Cotabato,Bank Transfer,4,183,2026-01-13 12:00:00,732,2026-01-15 12:00:00
+ORD-1301,Customer 416,Croissant,Cheese Bread,Vanilla,General Santos,Credit Card,8,396,2026-01-13 13:00:00,3168,2026-01-15 13:00:00
+ORD-1302,Customer 247,Croissant,Butter Cookie,Caramel,General Santos,GCash,10,186,2026-01-13 14:00:00,1860,2026-01-15 14:00:00
+ORD-1303,Customer 836,Cookie,Glazed Donut,Ube,General Santos,GCash,3,294,2026-01-13 15:00:00,882,2026-01-14 15:00:00
+ORD-1304,Customer 439,Croissant,Almond Croissant,Cheese,Koronadal,Cash,3,158,2026-01-13 16:00:00,474,2026-01-16 16:00:00
+ORD-1305,Customer 203,Cake,Fudge Brownie,Chocolate,Koronadal,Cash,8,362,2026-01-13 17:00:00,2896,2026-01-16 17:00:00
+ORD-1306,Customer 184,Bread,Chocolate Cake,Ube,Cotabato,Cash,5,336,2026-01-13 18:00:00,1680,2026-01-15 18:00:00
+ORD-1307,Customer 123,Brownie,Almond Croissant,Chocolate,General Santos,GCash,3,70,2026-01-13 19:00:00,210,2026-01-14 19:00:00
+ORD-1308,Customer 401,Cookie,Almond Croissant,Chocolate,Koronadal,Credit Card,10,139,2026-01-13 20:00:00,1390,2026-01-15 20:00:00
+ORD-1309,Customer 767,Bread,Fudge Brownie,Vanilla,Tacurong,Cash,1,345,2026-01-13 21:00:00,345,2026-01-16 21:00:00
+ORD-1310,Customer 294,Cookie,Chocolate Cake,Ube,Cotabato,Credit Card,3,161,2026-01-13 22:00:00,483,2026-01-14 22:00:00
+ORD-1311,Customer 280,Muffin,Almond Croissant,Vanilla,Davao,Cash,9,350,2026-01-13 23:00:00,3150,2026-01-16 23:00:00
+ORD-1312,Customer 837,Donut,Glazed Donut,Strawberry,Cotabato,Bank Transfer,5,126,2026-01-14 00:00:00,630,2026-01-17 00:00:00
+ORD-1313,Customer 884,Muffin,Glazed Donut,Chocolate,Davao,Bank Transfer,10,226,2026-01-14 01:00:00,2260,2026-01-15 01:00:00
+ORD-1314,Customer 610,Croissant,Glazed Donut,Cheese,General Santos,Cash,2,392,2026-01-14 02:00:00,784,2026-01-15 02:00:00
+ORD-1315,Customer 198,Bread,Chocolate Cake,Caramel,Davao,GCash,7,197,2026-01-14 03:00:00,1379,2026-01-16 03:00:00
+ORD-1316,Customer 982,Croissant,Almond Croissant,Cheese,General Santos,Cash,2,150,2026-01-14 04:00:00,300,2026-01-16 04:00:00
+ORD-1317,Customer 907,Donut,Chocolate Cake,Caramel,Tacurong,Cash,4,295,2026-01-14 05:00:00,1180,2026-01-17 05:00:00
+ORD-1318,Customer 511,Cookie,Glazed Donut,Chocolate,Davao,GCash,7,166,2026-01-14 06:00:00,1162,2026-01-15 06:00:00
+ORD-1319,Customer 752,Donut,Fudge Brownie,Chocolate,Cotabato,Bank Transfer,4,141,2026-01-14 07:00:00,564,2026-01-15 07:00:00
+ORD-1320,Customer 144,Cake,Almond Croissant,Chocolate,General Santos,Credit Card,7,450,2026-01-14 08:00:00,3150,2026-01-16 08:00:00
+ORD-1321,Customer 609,Donut,Almond Croissant,Vanilla,Cotabato,Cash,7,77,2026-01-14 09:00:00,539,2026-01-17 09:00:00
+ORD-1322,Customer 201,Cake,Blueberry Muffin,Ube,Koronadal,GCash,1,474,2026-01-14 10:00:00,474,2026-01-17 10:00:00
+ORD-1323,Customer 124,Donut,Blueberry Muffin,Caramel,General Santos,Cash,6,499,2026-01-14 11:00:00,2994,2026-01-16 11:00:00
+ORD-1324,Customer 187,Brownie,Cheese Bread,Ube,Davao,GCash,9,74,2026-01-14 12:00:00,666,2026-01-15 12:00:00
+ORD-1325,Customer 326,Cake,Butter Cookie,Vanilla,General Santos,Credit Card,2,107,2026-01-14 13:00:00,214,2026-01-16 13:00:00
+ORD-1326,Customer 464,Bread,Blueberry Muffin,Vanilla,Cotabato,Credit Card,3,346,2026-01-14 14:00:00,1038,2026-01-16 14:00:00
+ORD-1327,Customer 349,Croissant,Chocolate Cake,Blueberry,Tacurong,Bank Transfer,10,183,2026-01-14 15:00:00,1830,2026-01-16 15:00:00
+ORD-1328,Customer 771,Croissant,Blueberry Muffin,Cheese,General Santos,GCash,5,380,2026-01-14 16:00:00,1900,2026-01-16 16:00:00
+ORD-1329,Customer 660,Muffin,Cheese Bread,Cheese,Davao,GCash,9,298,2026-01-14 17:00:00,2682,2026-01-15 17:00:00
+ORD-1330,Customer 764,Croissant,Almond Croissant,Strawberry,Koronadal,Bank Transfer,4,87,2026-01-14 18:00:00,348,2026-01-16 18:00:00
+ORD-1331,Customer 955,Cookie,Cheese Bread,Vanilla,Tacurong,Bank Transfer,1,439,2026-01-14 19:00:00,439,2026-01-15 19:00:00
+ORD-1332,Customer 932,Brownie,Almond Croissant,Caramel,Koronadal,GCash,4,478,2026-01-14 20:00:00,1912,2026-01-16 20:00:00
+ORD-1333,Customer 403,Donut,Fudge Brownie,Blueberry,General Santos,Bank Transfer,6,124,2026-01-14 21:00:00,744,2026-01-17 21:00:00
+ORD-1334,Customer 346,Muffin,Fudge Brownie,Blueberry,Cotabato,Credit Card,5,191,2026-01-14 22:00:00,955,2026-01-15 22:00:00
+ORD-1335,Customer 963,Cookie,Almond Croissant,Ube,Cotabato,Cash,1,371,2026-01-14 23:00:00,371,2026-01-17 23:00:00
+ORD-1336,Customer 511,Cookie,Butter Cookie,Cheese,Davao,Credit Card,4,217,2026-01-15 00:00:00,868,2026-01-17 00:00:00
+ORD-1337,Customer 147,Cake,Blueberry Muffin,Vanilla,Cotabato,Bank Transfer,6,308,2026-01-15 01:00:00,1848,2026-01-17 01:00:00
+ORD-1338,Customer 148,Croissant,Chocolate Cake,Strawberry,Tacurong,GCash,10,422,2026-01-15 02:00:00,4220,2026-01-17 02:00:00
+ORD-1339,Customer 864,Bread,Chocolate Cake,Vanilla,Cotabato,GCash,10,404,2026-01-15 03:00:00,4040,2026-01-16 03:00:00
+ORD-1340,Customer 711,Bread,Glazed Donut,Ube,Davao,Credit Card,4,274,2026-01-15 04:00:00,1096,2026-01-18 04:00:00
+ORD-1341,Customer 820,Muffin,Almond Croissant,Chocolate,General Santos,GCash,9,201,2026-01-15 05:00:00,1809,2026-01-16 05:00:00
+ORD-1342,Customer 489,Brownie,Chocolate Cake,Vanilla,General Santos,Bank Transfer,5,68,2026-01-15 06:00:00,340,2026-01-16 06:00:00
+ORD-1343,Customer 929,Bread,Butter Cookie,Ube,Cotabato,Credit Card,8,195,2026-01-15 07:00:00,1560,2026-01-17 07:00:00
+ORD-1344,Customer 936,Donut,Almond Croissant,Chocolate,Koronadal,GCash,9,497,2026-01-15 08:00:00,4473,2026-01-18 08:00:00
+ORD-1345,Customer 640,Bread,Butter Cookie,Chocolate,General Santos,Cash,10,290,2026-01-15 09:00:00,2900,2026-01-17 09:00:00
+ORD-1346,Customer 551,Muffin,Chocolate Cake,Strawberry,Cotabato,Cash,5,421,2026-01-15 10:00:00,2105,2026-01-16 10:00:00
+ORD-1347,Customer 338,Bread,Chocolate Cake,Caramel,Davao,Bank Transfer,6,430,2026-01-15 11:00:00,2580,2026-01-17 11:00:00
+ORD-1348,Customer 872,Donut,Glazed Donut,Cheese,Cotabato,GCash,1,393,2026-01-15 12:00:00,393,2026-01-18 12:00:00
+ORD-1349,Customer 641,Cake,Chocolate Cake,Vanilla,General Santos,Bank Transfer,7,286,2026-01-15 13:00:00,2002,2026-01-17 13:00:00
+ORD-1350,Customer 779,Brownie,Almond Croissant,Chocolate,Davao,Credit Card,4,84,2026-01-15 14:00:00,336,2026-01-18 14:00:00
+ORD-1351,Customer 988,Muffin,Fudge Brownie,Vanilla,Cotabato,Cash,2,239,2026-01-15 15:00:00,478,2026-01-18 15:00:00
+ORD-1352,Customer 953,Cake,Almond Croissant,Caramel,Tacurong,Credit Card,5,50,2026-01-15 16:00:00,250,2026-01-17 16:00:00
+ORD-1353,Customer 473,Cake,Almond Croissant,Cheese,Davao,GCash,3,202,2026-01-15 17:00:00,606,2026-01-16 17:00:00
+ORD-1354,Customer 946,Cake,Glazed Donut,Caramel,Tacurong,Bank Transfer,6,478,2026-01-15 18:00:00,2868,2026-01-17 18:00:00
+ORD-1355,Customer 151,Cookie,Glazed Donut,Cheese,Koronadal,Bank Transfer,8,482,2026-01-15 19:00:00,3856,2026-01-16 19:00:00
+ORD-1356,Customer 415,Brownie,Chocolate Cake,Blueberry,Davao,Bank Transfer,7,175,2026-01-15 20:00:00,1225,2026-01-16 20:00:00
+ORD-1357,Customer 990,Croissant,Cheese Bread,Cheese,Tacurong,Credit Card,3,394,2026-01-15 21:00:00,1182,2026-01-17 21:00:00
+ORD-1358,Customer 298,Brownie,Cheese Bread,Strawberry,General Santos,Cash,8,449,2026-01-15 22:00:00,3592,2026-01-16 22:00:00
+ORD-1359,Customer 611,Cookie,Glazed Donut,Caramel,General Santos,Credit Card,2,275,2026-01-15 23:00:00,550,2026-01-16 23:00:00
+ORD-1360,Customer 263,Croissant,Chocolate Cake,Chocolate,Koronadal,Credit Card,10,270,2026-01-16 00:00:00,2700,2026-01-18 00:00:00
+ORD-1361,Customer 764,Brownie,Cheese Bread,Blueberry,Davao,GCash,9,452,2026-01-16 01:00:00,4068,2026-01-18 01:00:00
+ORD-1362,Customer 144,Cake,Chocolate Cake,Strawberry,Davao,GCash,4,456,2026-01-16 02:00:00,1824,2026-01-18 02:00:00
+ORD-1363,Customer 346,Muffin,Chocolate Cake,Vanilla,Davao,GCash,1,260,2026-01-16 03:00:00,260,2026-01-17 03:00:00
+ORD-1364,Customer 624,Croissant,Chocolate Cake,Caramel,Koronadal,Cash,8,74,2026-01-16 04:00:00,592,2026-01-19 04:00:00
+ORD-1365,Customer 572,Donut,Blueberry Muffin,Ube,Davao,Cash,7,65,2026-01-16 05:00:00,455,2026-01-17 05:00:00
+ORD-1366,Customer 881,Donut,Almond Croissant,Ube,General Santos,GCash,5,231,2026-01-16 06:00:00,1155,2026-01-19 06:00:00
+ORD-1367,Customer 2,Bread,Chocolate Cake,Chocolate,Tacurong,GCash,10,378,2026-01-16 07:00:00,3780,2026-01-18 07:00:00
+ORD-1368,Customer 897,Croissant,Blueberry Muffin,Cheese,General Santos,Cash,5,178,2026-01-16 08:00:00,890,2026-01-19 08:00:00
+ORD-1369,Customer 304,Muffin,Glazed Donut,Chocolate,General Santos,Bank Transfer,7,91,2026-01-16 09:00:00,637,2026-01-18 09:00:00
+ORD-1370,Customer 254,Cookie,Cheese Bread,Ube,Tacurong,Cash,5,452,2026-01-16 10:00:00,2260,2026-01-18 10:00:00
+ORD-1371,Customer 652,Cake,Almond Croissant,Vanilla,General Santos,Cash,8,467,2026-01-16 11:00:00,3736,2026-01-19 11:00:00
+ORD-1372,Customer 453,Bread,Fudge Brownie,Blueberry,Koronadal,Cash,6,385,2026-01-16 12:00:00,2310,2026-01-18 12:00:00
+ORD-1373,Customer 37,Donut,Cheese Bread,Blueberry,Tacurong,GCash,5,285,2026-01-16 13:00:00,1425,2026-01-19 13:00:00
+ORD-1374,Customer 160,Cookie,Almond Croissant,Caramel,General Santos,Bank Transfer,9,409,2026-01-16 14:00:00,3681,2026-01-18 14:00:00
+ORD-1375,Customer 9,Cookie,Fudge Brownie,Blueberry,Cotabato,Cash,2,488,2026-01-16 15:00:00,976,2026-01-17 15:00:00
+ORD-1376,Customer 233,Cake,Cheese Bread,Caramel,General Santos,GCash,1,451,2026-01-16 16:00:00,451,2026-01-17 16:00:00
+ORD-1377,Customer 99,Croissant,Almond Croissant,Caramel,Koronadal,Credit Card,8,83,2026-01-16 17:00:00,664,2026-01-18 17:00:00
+ORD-1378,Customer 659,Donut,Cheese Bread,Caramel,Davao,Credit Card,3,394,2026-01-16 18:00:00,1182,2026-01-18 18:00:00
+ORD-1379,Customer 816,Muffin,Cheese Bread,Ube,General Santos,Cash,7,430,2026-01-16 19:00:00,3010,2026-01-19 19:00:00
+ORD-1380,Customer 208,Cookie,Fudge Brownie,Ube,Davao,Credit Card,10,94,2026-01-16 20:00:00,940,2026-01-17 20:00:00
+ORD-1381,Customer 131,Cake,Cheese Bread,Cheese,Cotabato,Bank Transfer,8,183,2026-01-16 21:00:00,1464,2026-01-19 21:00:00
+ORD-1382,Customer 404,Muffin,Cheese Bread,Strawberry,General Santos,Credit Card,6,70,2026-01-16 22:00:00,420,2026-01-18 22:00:00
+ORD-1383,Customer 152,Croissant,Fudge Brownie,Caramel,Tacurong,Credit Card,10,171,2026-01-16 23:00:00,1710,2026-01-18 23:00:00
+ORD-1384,Customer 54,Donut,Glazed Donut,Caramel,Davao,Bank Transfer,9,119,2026-01-17 00:00:00,1071,2026-01-20 00:00:00
+ORD-1385,Customer 120,Croissant,Chocolate Cake,Strawberry,Cotabato,Cash,7,401,2026-01-17 01:00:00,2807,2026-01-19 01:00:00
+ORD-1386,Customer 673,Cookie,Butter Cookie,Chocolate,Tacurong,Cash,10,410,2026-01-17 02:00:00,4100,2026-01-18 02:00:00
+ORD-1387,Customer 920,Muffin,Blueberry Muffin,Caramel,Tacurong,Bank Transfer,5,97,2026-01-17 03:00:00,485,2026-01-20 03:00:00
+ORD-1388,Customer 628,Muffin,Butter Cookie,Cheese,Tacurong,Bank Transfer,8,88,2026-01-17 04:00:00,704,2026-01-18 04:00:00
+ORD-1389,Customer 587,Muffin,Butter Cookie,Blueberry,Tacurong,Bank Transfer,2,336,2026-01-17 05:00:00,672,2026-01-18 05:00:00
+ORD-1390,Customer 625,Cookie,Almond Croissant,Blueberry,General Santos,Credit Card,7,59,2026-01-17 06:00:00,413,2026-01-18 06:00:00
+ORD-1391,Customer 968,Cookie,Chocolate Cake,Vanilla,General Santos,Bank Transfer,4,79,2026-01-17 07:00:00,316,2026-01-20 07:00:00
+ORD-1392,Customer 420,Croissant,Almond Croissant,Vanilla,General Santos,GCash,9,293,2026-01-17 08:00:00,2637,2026-01-19 08:00:00
+ORD-1393,Customer 422,Bread,Chocolate Cake,Blueberry,Cotabato,Credit Card,1,323,2026-01-17 09:00:00,323,2026-01-18 09:00:00
+ORD-1394,Customer 104,Croissant,Fudge Brownie,Blueberry,Cotabato,Cash,7,493,2026-01-17 10:00:00,3451,2026-01-18 10:00:00
+ORD-1395,Customer 852,Donut,Fudge Brownie,Ube,Cotabato,Cash,6,137,2026-01-17 11:00:00,822,2026-01-18 11:00:00
+ORD-1396,Customer 254,Cake,Chocolate Cake,Cheese,Koronadal,Cash,8,293,2026-01-17 12:00:00,2344,2026-01-19 12:00:00
+ORD-1397,Customer 227,Muffin,Cheese Bread,Strawberry,Cotabato,Credit Card,5,430,2026-01-17 13:00:00,2150,2026-01-19 13:00:00
+ORD-1398,Customer 112,Bread,Glazed Donut,Vanilla,General Santos,GCash,1,378,2026-01-17 14:00:00,378,2026-01-20 14:00:00
+ORD-1399,Customer 510,Cake,Cheese Bread,Ube,General Santos,Bank Transfer,1,64,2026-01-17 15:00:00,64,2026-01-19 15:00:00
+ORD-1400,Customer 473,Bread,Glazed Donut,Ube,Koronadal,Bank Transfer,9,53,2026-01-17 16:00:00,477,2026-01-20 16:00:00
+ORD-1401,Customer 99,Brownie,Almond Croissant,Strawberry,Koronadal,Cash,10,240,2026-01-17 17:00:00,2400,2026-01-20 17:00:00
+ORD-1402,Customer 153,Croissant,Glazed Donut,Ube,Cotabato,Cash,6,217,2026-01-17 18:00:00,1302,2026-01-20 18:00:00
+ORD-1403,Customer 861,Cookie,Almond Croissant,Cheese,Davao,Credit Card,10,58,2026-01-17 19:00:00,580,2026-01-20 19:00:00
+ORD-1404,Customer 914,Muffin,Fudge Brownie,Blueberry,Koronadal,GCash,5,158,2026-01-17 20:00:00,790,2026-01-20 20:00:00
+ORD-1405,Customer 896,Croissant,Butter Cookie,Caramel,Tacurong,Bank Transfer,1,186,2026-01-17 21:00:00,186,2026-01-18 21:00:00
+ORD-1406,Customer 878,Cake,Fudge Brownie,Strawberry,General Santos,Credit Card,6,203,2026-01-17 22:00:00,1218,2026-01-19 22:00:00
+ORD-1407,Customer 338,Brownie,Fudge Brownie,Blueberry,Tacurong,Bank Transfer,6,437,2026-01-17 23:00:00,2622,2026-01-18 23:00:00
+ORD-1408,Customer 706,Brownie,Butter Cookie,Blueberry,General Santos,Cash,3,258,2026-01-18 00:00:00,774,2026-01-21 00:00:00
+ORD-1409,Customer 822,Brownie,Glazed Donut,Chocolate,General Santos,Bank Transfer,8,321,2026-01-18 01:00:00,2568,2026-01-20 01:00:00
+ORD-1410,Customer 163,Cake,Glazed Donut,Strawberry,Koronadal,GCash,1,192,2026-01-18 02:00:00,192,2026-01-19 02:00:00
+ORD-1411,Customer 720,Cake,Almond Croissant,Ube,Koronadal,GCash,1,148,2026-01-18 03:00:00,148,2026-01-19 03:00:00
+ORD-1412,Customer 957,Cake,Cheese Bread,Caramel,Tacurong,Cash,6,426,2026-01-18 04:00:00,2556,2026-01-21 04:00:00
+ORD-1413,Customer 681,Cake,Almond Croissant,Strawberry,General Santos,GCash,10,357,2026-01-18 05:00:00,3570,2026-01-19 05:00:00
+ORD-1414,Customer 996,Brownie,Cheese Bread,Ube,Tacurong,GCash,1,118,2026-01-18 06:00:00,118,2026-01-19 06:00:00
+ORD-1415,Customer 161,Brownie,Fudge Brownie,Blueberry,Davao,Credit Card,6,296,2026-01-18 07:00:00,1776,2026-01-19 07:00:00
+ORD-1416,Customer 580,Bread,Butter Cookie,Caramel,Tacurong,Bank Transfer,1,310,2026-01-18 08:00:00,310,2026-01-19 08:00:00
+ORD-1417,Customer 801,Croissant,Fudge Brownie,Ube,Cotabato,Cash,6,325,2026-01-18 09:00:00,1950,2026-01-19 09:00:00
+ORD-1418,Customer 398,Muffin,Chocolate Cake,Cheese,Tacurong,Cash,3,128,2026-01-18 10:00:00,384,2026-01-21 10:00:00
+ORD-1419,Customer 277,Cookie,Glazed Donut,Ube,Cotabato,Cash,8,195,2026-01-18 11:00:00,1560,2026-01-21 11:00:00
+ORD-1420,Customer 816,Brownie,Cheese Bread,Chocolate,Cotabato,Cash,6,160,2026-01-18 12:00:00,960,2026-01-19 12:00:00
+ORD-1421,Customer 916,Cookie,Almond Croissant,Blueberry,Cotabato,Cash,1,307,2026-01-18 13:00:00,307,2026-01-21 13:00:00
+ORD-1422,Customer 504,Croissant,Butter Cookie,Ube,Davao,GCash,5,142,2026-01-18 14:00:00,710,2026-01-21 14:00:00
+ORD-1423,Customer 896,Croissant,Cheese Bread,Vanilla,Tacurong,Credit Card,8,62,2026-01-18 15:00:00,496,2026-01-20 15:00:00
+ORD-1424,Customer 392,Cookie,Almond Croissant,Vanilla,Tacurong,Cash,3,309,2026-01-18 16:00:00,927,2026-01-19 16:00:00
+ORD-1425,Customer 135,Brownie,Glazed Donut,Chocolate,Davao,Credit Card,6,475,2026-01-18 17:00:00,2850,2026-01-21 17:00:00
+ORD-1426,Customer 195,Cookie,Fudge Brownie,Cheese,General Santos,Credit Card,5,158,2026-01-18 18:00:00,790,2026-01-21 18:00:00
+ORD-1427,Customer 401,Bread,Glazed Donut,Blueberry,Koronadal,GCash,6,379,2026-01-18 19:00:00,2274,2026-01-19 19:00:00
+ORD-1428,Customer 640,Donut,Blueberry Muffin,Strawberry,Tacurong,Cash,10,238,2026-01-18 20:00:00,2380,2026-01-20 20:00:00
+ORD-1429,Customer 33,Brownie,Chocolate Cake,Chocolate,Koronadal,GCash,1,144,2026-01-18 21:00:00,144,2026-01-19 21:00:00
+ORD-1430,Customer 688,Brownie,Blueberry Muffin,Cheese,Davao,Cash,7,154,2026-01-18 22:00:00,1078,2026-01-20 22:00:00
+ORD-1431,Customer 460,Muffin,Butter Cookie,Strawberry,General Santos,GCash,9,57,2026-01-18 23:00:00,513,2026-01-19 23:00:00
+ORD-1432,Customer 955,Cake,Cheese Bread,Vanilla,General Santos,Credit Card,2,116,2026-01-19 00:00:00,232,2026-01-20 00:00:00
+ORD-1433,Customer 883,Donut,Butter Cookie,Vanilla,General Santos,Cash,10,240,2026-01-19 01:00:00,2400,2026-01-20 01:00:00
+ORD-1434,Customer 470,Croissant,Fudge Brownie,Strawberry,Davao,Bank Transfer,5,415,2026-01-19 02:00:00,2075,2026-01-20 02:00:00
+ORD-1435,Customer 375,Brownie,Almond Croissant,Chocolate,Cotabato,Credit Card,10,305,2026-01-19 03:00:00,3050,2026-01-21 03:00:00
+ORD-1436,Customer 22,Cookie,Glazed Donut,Vanilla,Cotabato,Bank Transfer,4,58,2026-01-19 04:00:00,232,2026-01-21 04:00:00
+ORD-1437,Customer 750,Donut,Blueberry Muffin,Blueberry,Koronadal,Credit Card,6,166,2026-01-19 05:00:00,996,2026-01-22 05:00:00
+ORD-1438,Customer 670,Muffin,Blueberry Muffin,Caramel,Cotabato,GCash,6,316,2026-01-19 06:00:00,1896,2026-01-20 06:00:00
+ORD-1439,Customer 38,Croissant,Fudge Brownie,Ube,Cotabato,Cash,2,148,2026-01-19 07:00:00,296,2026-01-21 07:00:00
+ORD-1440,Customer 230,Cake,Blueberry Muffin,Strawberry,General Santos,Credit Card,2,347,2026-01-19 08:00:00,694,2026-01-21 08:00:00
+ORD-1441,Customer 365,Cake,Fudge Brownie,Strawberry,General Santos,GCash,4,446,2026-01-19 09:00:00,1784,2026-01-21 09:00:00
+ORD-1442,Customer 563,Muffin,Butter Cookie,Vanilla,Koronadal,Cash,1,213,2026-01-19 10:00:00,213,2026-01-20 10:00:00
+ORD-1443,Customer 438,Muffin,Glazed Donut,Chocolate,Tacurong,Cash,9,425,2026-01-19 11:00:00,3825,2026-01-22 11:00:00
+ORD-1444,Customer 776,Cookie,Cheese Bread,Blueberry,Koronadal,Credit Card,7,190,2026-01-19 12:00:00,1330,2026-01-21 12:00:00
+ORD-1445,Customer 283,Brownie,Almond Croissant,Chocolate,Koronadal,Cash,7,317,2026-01-19 13:00:00,2219,2026-01-20 13:00:00
+ORD-1446,Customer 27,Cake,Cheese Bread,Cheese,Davao,Credit Card,3,86,2026-01-19 14:00:00,258,2026-01-21 14:00:00
+ORD-1447,Customer 226,Croissant,Butter Cookie,Cheese,Davao,Cash,3,123,2026-01-19 15:00:00,369,2026-01-21 15:00:00
+ORD-1448,Customer 277,Donut,Almond Croissant,Caramel,Koronadal,Bank Transfer,1,122,2026-01-19 16:00:00,122,2026-01-22 16:00:00
+ORD-1449,Customer 798,Croissant,Blueberry Muffin,Vanilla,Koronadal,GCash,3,357,2026-01-19 17:00:00,1071,2026-01-21 17:00:00
+ORD-1450,Customer 609,Bread,Chocolate Cake,Vanilla,Koronadal,Bank Transfer,3,248,2026-01-19 18:00:00,744,2026-01-21 18:00:00
+ORD-1451,Customer 284,Bread,Butter Cookie,Vanilla,Cotabato,Credit Card,4,179,2026-01-19 19:00:00,716,2026-01-20 19:00:00
+ORD-1452,Customer 879,Muffin,Butter Cookie,Caramel,Davao,Bank Transfer,4,295,2026-01-19 20:00:00,1180,2026-01-20 20:00:00
+ORD-1453,Customer 960,Cookie,Glazed Donut,Cheese,Koronadal,Credit Card,3,361,2026-01-19 21:00:00,1083,2026-01-22 21:00:00
+ORD-1454,Customer 481,Bread,Cheese Bread,Chocolate,General Santos,Cash,10,109,2026-01-19 22:00:00,1090,2026-01-20 22:00:00
+ORD-1455,Customer 453,Cake,Butter Cookie,Caramel,General Santos,Cash,8,328,2026-01-19 23:00:00,2624,2026-01-20 23:00:00
+ORD-1456,Customer 829,Croissant,Butter Cookie,Caramel,Cotabato,Credit Card,8,152,2026-01-20 00:00:00,1216,2026-01-23 00:00:00
+ORD-1457,Customer 816,Croissant,Blueberry Muffin,Chocolate,Cotabato,Bank Transfer,1,345,2026-01-20 01:00:00,345,2026-01-22 01:00:00
+ORD-1458,Customer 659,Muffin,Blueberry Muffin,Vanilla,Tacurong,Cash,7,369,2026-01-20 02:00:00,2583,2026-01-23 02:00:00
+ORD-1459,Customer 516,Brownie,Almond Croissant,Blueberry,Tacurong,GCash,2,390,2026-01-20 03:00:00,780,2026-01-21 03:00:00
+ORD-1460,Customer 547,Brownie,Fudge Brownie,Chocolate,Tacurong,Cash,1,200,2026-01-20 04:00:00,200,2026-01-23 04:00:00
+ORD-1461,Customer 192,Donut,Fudge Brownie,Cheese,Cotabato,GCash,3,206,2026-01-20 05:00:00,618,2026-01-22 05:00:00
+ORD-1462,Customer 49,Muffin,Chocolate Cake,Strawberry,Cotabato,Bank Transfer,4,255,2026-01-20 06:00:00,1020,2026-01-23 06:00:00
+ORD-1463,Customer 512,Donut,Fudge Brownie,Strawberry,Cotabato,GCash,6,228,2026-01-20 07:00:00,1368,2026-01-21 07:00:00
+ORD-1464,Customer 17,Brownie,Glazed Donut,Ube,General Santos,GCash,10,246,2026-01-20 08:00:00,2460,2026-01-21 08:00:00
+ORD-1465,Customer 172,Muffin,Chocolate Cake,Ube,Cotabato,GCash,5,272,2026-01-20 09:00:00,1360,2026-01-23 09:00:00
+ORD-1466,Customer 220,Muffin,Almond Croissant,Caramel,General Santos,GCash,4,138,2026-01-20 10:00:00,552,2026-01-22 10:00:00
+ORD-1467,Customer 158,Muffin,Blueberry Muffin,Strawberry,Tacurong,Cash,8,336,2026-01-20 11:00:00,2688,2026-01-23 11:00:00
+ORD-1468,Customer 477,Brownie,Fudge Brownie,Blueberry,Tacurong,GCash,4,483,2026-01-20 12:00:00,1932,2026-01-22 12:00:00
+ORD-1469,Customer 46,Donut,Cheese Bread,Vanilla,Tacurong,Cash,10,325,2026-01-20 13:00:00,3250,2026-01-22 13:00:00
+ORD-1470,Customer 373,Donut,Blueberry Muffin,Cheese,Koronadal,GCash,2,285,2026-01-20 14:00:00,570,2026-01-23 14:00:00
+ORD-1471,Customer 518,Muffin,Glazed Donut,Ube,Koronadal,Credit Card,3,232,2026-01-20 15:00:00,696,2026-01-22 15:00:00
+ORD-1472,Customer 99,Bread,Blueberry Muffin,Blueberry,Davao,Bank Transfer,6,258,2026-01-20 16:00:00,1548,2026-01-21 16:00:00
+ORD-1473,Customer 892,Cookie,Glazed Donut,Cheese,Davao,GCash,8,179,2026-01-20 17:00:00,1432,2026-01-23 17:00:00
+ORD-1474,Customer 745,Brownie,Glazed Donut,Cheese,Davao,Credit Card,8,202,2026-01-20 18:00:00,1616,2026-01-22 18:00:00
+ORD-1475,Customer 37,Cookie,Glazed Donut,Vanilla,Koronadal,GCash,9,62,2026-01-20 19:00:00,558,2026-01-21 19:00:00
+ORD-1476,Customer 280,Cookie,Almond Croissant,Caramel,Koronadal,GCash,7,171,2026-01-20 20:00:00,1197,2026-01-23 20:00:00
+ORD-1477,Customer 349,Donut,Glazed Donut,Strawberry,Davao,GCash,2,408,2026-01-20 21:00:00,816,2026-01-21 21:00:00
+ORD-1478,Customer 497,Donut,Glazed Donut,Vanilla,Davao,Credit Card,8,269,2026-01-20 22:00:00,2152,2026-01-21 22:00:00
+ORD-1479,Customer 302,Bread,Cheese Bread,Blueberry,Cotabato,Bank Transfer,7,155,2026-01-20 23:00:00,1085,2026-01-21 23:00:00
+ORD-1480,Customer 181,Cookie,Chocolate Cake,Caramel,Davao,Credit Card,8,424,2026-01-21 00:00:00,3392,2026-01-23 00:00:00
+ORD-1481,Customer 607,Cookie,Butter Cookie,Blueberry,Cotabato,Bank Transfer,3,119,2026-01-21 01:00:00,357,2026-01-24 01:00:00
+ORD-1482,Customer 99,Muffin,Chocolate Cake,Caramel,General Santos,GCash,7,244,2026-01-21 02:00:00,1708,2026-01-24 02:00:00
+ORD-1483,Customer 700,Donut,Glazed Donut,Ube,Koronadal,Cash,10,235,2026-01-21 03:00:00,2350,2026-01-23 03:00:00
+ORD-1484,Customer 993,Cookie,Cheese Bread,Blueberry,Davao,GCash,9,148,2026-01-21 04:00:00,1332,2026-01-24 04:00:00
+ORD-1485,Customer 116,Croissant,Blueberry Muffin,Vanilla,Koronadal,Bank Transfer,3,131,2026-01-21 05:00:00,393,2026-01-22 05:00:00
+ORD-1486,Customer 191,Bread,Cheese Bread,Caramel,Koronadal,Credit Card,10,124,2026-01-21 06:00:00,1240,2026-01-24 06:00:00
+ORD-1487,Customer 253,Croissant,Glazed Donut,Caramel,Koronadal,GCash,6,423,2026-01-21 07:00:00,2538,2026-01-23 07:00:00
+ORD-1488,Customer 981,Croissant,Cheese Bread,Cheese,General Santos,Credit Card,2,389,2026-01-21 08:00:00,778,2026-01-22 08:00:00
+ORD-1489,Customer 928,Brownie,Fudge Brownie,Cheese,Tacurong,Credit Card,2,241,2026-01-21 09:00:00,482,2026-01-23 09:00:00
+ORD-1490,Customer 983,Brownie,Cheese Bread,Chocolate,Davao,Credit Card,5,374,2026-01-21 10:00:00,1870,2026-01-22 10:00:00
+ORD-1491,Customer 161,Bread,Glazed Donut,Blueberry,Tacurong,GCash,5,263,2026-01-21 11:00:00,1315,2026-01-22 11:00:00
+ORD-1492,Customer 256,Croissant,Almond Croissant,Cheese,Tacurong,Credit Card,7,364,2026-01-21 12:00:00,2548,2026-01-24 12:00:00
+ORD-1493,Customer 323,Cookie,Fudge Brownie,Chocolate,Tacurong,Credit Card,2,493,2026-01-21 13:00:00,986,2026-01-22 13:00:00
+ORD-1494,Customer 128,Donut,Cheese Bread,Ube,Koronadal,GCash,7,431,2026-01-21 14:00:00,3017,2026-01-23 14:00:00
+ORD-1495,Customer 18,Bread,Butter Cookie,Ube,Cotabato,Credit Card,5,416,2026-01-21 15:00:00,2080,2026-01-24 15:00:00
+ORD-1496,Customer 793,Muffin,Butter Cookie,Cheese,Koronadal,GCash,6,367,2026-01-21 16:00:00,2202,2026-01-23 16:00:00
+ORD-1497,Customer 735,Croissant,Cheese Bread,Blueberry,Koronadal,Bank Transfer,8,193,2026-01-21 17:00:00,1544,2026-01-22 17:00:00
+ORD-1498,Customer 566,Bread,Almond Croissant,Caramel,Tacurong,Bank Transfer,10,433,2026-01-21 18:00:00,4330,2026-01-23 18:00:00
+ORD-1499,Customer 570,Cake,Blueberry Muffin,Strawberry,Koronadal,Bank Transfer,4,265,2026-01-21 19:00:00,1060,2026-01-23 19:00:00
+ORD-1500,Customer 323,Cake,Glazed Donut,Blueberry,Tacurong,Credit Card,7,410,2026-01-21 20:00:00,2870,2026-01-22 20:00:00
+ORD-1501,Customer 872,Brownie,Butter Cookie,Vanilla,Cotabato,Cash,6,373,2026-01-21 21:00:00,2238,2026-01-24 21:00:00
+ORD-1502,Customer 686,Donut,Blueberry Muffin,Ube,Davao,Cash,10,64,2026-01-21 22:00:00,640,2026-01-23 22:00:00
+ORD-1503,Customer 792,Cookie,Cheese Bread,Cheese,Tacurong,Credit Card,2,266,2026-01-21 23:00:00,532,2026-01-22 23:00:00
+ORD-1504,Customer 626,Donut,Blueberry Muffin,Cheese,Cotabato,Cash,8,488,2026-01-22 00:00:00,3904,2026-01-25 00:00:00
+ORD-1505,Customer 288,Donut,Fudge Brownie,Caramel,Davao,GCash,10,84,2026-01-22 01:00:00,840,2026-01-25 01:00:00
+ORD-1506,Customer 943,Donut,Chocolate Cake,Vanilla,General Santos,Cash,9,232,2026-01-22 02:00:00,2088,2026-01-25 02:00:00
+ORD-1507,Customer 854,Donut,Butter Cookie,Caramel,Tacurong,Credit Card,5,319,2026-01-22 03:00:00,1595,2026-01-24 03:00:00
+ORD-1508,Customer 663,Muffin,Cheese Bread,Vanilla,Tacurong,Credit Card,10,482,2026-01-22 04:00:00,4820,2026-01-24 04:00:00
+ORD-1509,Customer 962,Muffin,Glazed Donut,Strawberry,General Santos,GCash,4,407,2026-01-22 05:00:00,1628,2026-01-24 05:00:00
+ORD-1510,Customer 639,Brownie,Almond Croissant,Ube,General Santos,Bank Transfer,6,149,2026-01-22 06:00:00,894,2026-01-25 06:00:00
+ORD-1511,Customer 155,Bread,Fudge Brownie,Cheese,Tacurong,Credit Card,8,56,2026-01-22 07:00:00,448,2026-01-24 07:00:00
+ORD-1512,Customer 490,Cake,Cheese Bread,Cheese,General Santos,GCash,3,79,2026-01-22 08:00:00,237,2026-01-23 08:00:00
+ORD-1513,Customer 386,Donut,Glazed Donut,Strawberry,Koronadal,Cash,10,354,2026-01-22 09:00:00,3540,2026-01-24 09:00:00
+ORD-1514,Customer 986,Brownie,Almond Croissant,Chocolate,Davao,Cash,1,193,2026-01-22 10:00:00,193,2026-01-24 10:00:00
+ORD-1515,Customer 785,Bread,Almond Croissant,Ube,Davao,GCash,4,160,2026-01-22 11:00:00,640,2026-01-25 11:00:00
+ORD-1516,Customer 104,Cake,Cheese Bread,Caramel,Davao,GCash,4,281,2026-01-22 12:00:00,1124,2026-01-24 12:00:00
+ORD-1517,Customer 929,Croissant,Fudge Brownie,Strawberry,Koronadal,Credit Card,1,228,2026-01-22 13:00:00,228,2026-01-23 13:00:00
+ORD-1518,Customer 393,Cookie,Blueberry Muffin,Caramel,General Santos,Cash,9,121,2026-01-22 14:00:00,1089,2026-01-25 14:00:00
+ORD-1519,Customer 811,Muffin,Blueberry Muffin,Blueberry,Cotabato,GCash,3,259,2026-01-22 15:00:00,777,2026-01-23 15:00:00
+ORD-1520,Customer 246,Croissant,Almond Croissant,Cheese,General Santos,Cash,5,269,2026-01-22 16:00:00,1345,2026-01-25 16:00:00
+ORD-1521,Customer 176,Cake,Blueberry Muffin,Caramel,Tacurong,GCash,6,129,2026-01-22 17:00:00,774,2026-01-25 17:00:00
+ORD-1522,Customer 39,Croissant,Chocolate Cake,Vanilla,Davao,Cash,8,132,2026-01-22 18:00:00,1056,2026-01-24 18:00:00
+ORD-1523,Customer 477,Cookie,Almond Croissant,Caramel,General Santos,Bank Transfer,6,91,2026-01-22 19:00:00,546,2026-01-23 19:00:00
+ORD-1524,Customer 682,Brownie,Almond Croissant,Blueberry,Cotabato,Credit Card,3,322,2026-01-22 20:00:00,966,2026-01-25 20:00:00
+ORD-1525,Customer 759,Cake,Glazed Donut,Ube,Tacurong,Cash,6,240,2026-01-22 21:00:00,1440,2026-01-24 21:00:00
+ORD-1526,Customer 538,Croissant,Blueberry Muffin,Cheese,Koronadal,Bank Transfer,1,222,2026-01-22 22:00:00,222,2026-01-25 22:00:00
+ORD-1527,Customer 867,Muffin,Fudge Brownie,Strawberry,Koronadal,Cash,4,56,2026-01-22 23:00:00,224,2026-01-25 23:00:00
+ORD-1528,Customer 818,Muffin,Almond Croissant,Blueberry,Cotabato,Cash,6,204,2026-01-23 00:00:00,1224,2026-01-26 00:00:00
+ORD-1529,Customer 921,Bread,Fudge Brownie,Cheese,Tacurong,Bank Transfer,7,59,2026-01-23 01:00:00,413,2026-01-26 01:00:00
+ORD-1530,Customer 408,Croissant,Chocolate Cake,Caramel,Davao,Cash,10,83,2026-01-23 02:00:00,830,2026-01-26 02:00:00
+ORD-1531,Customer 525,Donut,Glazed Donut,Ube,General Santos,Cash,3,85,2026-01-23 03:00:00,255,2026-01-26 03:00:00
+ORD-1532,Customer 828,Croissant,Cheese Bread,Chocolate,Tacurong,Credit Card,9,458,2026-01-23 04:00:00,4122,2026-01-25 04:00:00
+ORD-1533,Customer 506,Brownie,Fudge Brownie,Ube,Koronadal,Bank Transfer,7,55,2026-01-23 05:00:00,385,2026-01-26 05:00:00
+ORD-1534,Customer 903,Cake,Almond Croissant,Chocolate,Cotabato,Bank Transfer,1,457,2026-01-23 06:00:00,457,2026-01-24 06:00:00
+ORD-1535,Customer 825,Cake,Chocolate Cake,Vanilla,Cotabato,GCash,2,451,2026-01-23 07:00:00,902,2026-01-25 07:00:00
+ORD-1536,Customer 36,Brownie,Butter Cookie,Ube,General Santos,Cash,1,264,2026-01-23 08:00:00,264,2026-01-24 08:00:00
+ORD-1537,Customer 685,Croissant,Chocolate Cake,Cheese,Cotabato,Credit Card,9,183,2026-01-23 09:00:00,1647,2026-01-26 09:00:00
+ORD-1538,Customer 20,Brownie,Chocolate Cake,Chocolate,Cotabato,Cash,9,334,2026-01-23 10:00:00,3006,2026-01-24 10:00:00
+ORD-1539,Customer 321,Cookie,Glazed Donut,Strawberry,Tacurong,Cash,7,175,2026-01-23 11:00:00,1225,2026-01-26 11:00:00
+ORD-1540,Customer 776,Brownie,Cheese Bread,Cheese,Davao,GCash,10,458,2026-01-23 12:00:00,4580,2026-01-26 12:00:00
+ORD-1541,Customer 512,Muffin,Butter Cookie,Strawberry,General Santos,Cash,3,488,2026-01-23 13:00:00,1464,2026-01-25 13:00:00
+ORD-1542,Customer 400,Brownie,Blueberry Muffin,Ube,Tacurong,Credit Card,5,386,2026-01-23 14:00:00,1930,2026-01-25 14:00:00
+ORD-1543,Customer 654,Cake,Blueberry Muffin,Strawberry,Davao,Credit Card,4,223,2026-01-23 15:00:00,892,2026-01-26 15:00:00
+ORD-1544,Customer 972,Muffin,Fudge Brownie,Chocolate,Tacurong,GCash,7,201,2026-01-23 16:00:00,1407,2026-01-25 16:00:00
+ORD-1545,Customer 883,Cake,Chocolate Cake,Cheese,Tacurong,Cash,9,380,2026-01-23 17:00:00,3420,2026-01-24 17:00:00
+ORD-1546,Customer 471,Bread,Glazed Donut,Caramel,Cotabato,Credit Card,2,75,2026-01-23 18:00:00,150,2026-01-25 18:00:00
+ORD-1547,Customer 143,Donut,Glazed Donut,Blueberry,Davao,Cash,8,432,2026-01-23 19:00:00,3456,2026-01-25 19:00:00
+ORD-1548,Customer 92,Cake,Blueberry Muffin,Chocolate,General Santos,Cash,9,164,2026-01-23 20:00:00,1476,2026-01-24 20:00:00
+ORD-1549,Customer 354,Muffin,Fudge Brownie,Chocolate,General Santos,Cash,10,431,2026-01-23 21:00:00,4310,2026-01-25 21:00:00
+ORD-1550,Customer 834,Bread,Fudge Brownie,Caramel,Davao,GCash,10,333,2026-01-23 22:00:00,3330,2026-01-26 22:00:00
+ORD-1551,Customer 800,Cake,Fudge Brownie,Cheese,Cotabato,Cash,9,436,2026-01-23 23:00:00,3924,2026-01-24 23:00:00
+ORD-1552,Customer 727,Cookie,Butter Cookie,Cheese,Koronadal,Credit Card,10,124,2026-01-24 00:00:00,1240,2026-01-27 00:00:00
+ORD-1553,Customer 959,Brownie,Cheese Bread,Ube,Tacurong,Cash,7,215,2026-01-24 01:00:00,1505,2026-01-25 01:00:00
+ORD-1554,Customer 854,Donut,Butter Cookie,Strawberry,Cotabato,Credit Card,9,238,2026-01-24 02:00:00,2142,2026-01-27 02:00:00
+ORD-1555,Customer 51,Cake,Almond Croissant,Ube,Davao,Cash,9,127,2026-01-24 03:00:00,1143,2026-01-27 03:00:00
+ORD-1556,Customer 665,Bread,Almond Croissant,Caramel,Tacurong,Credit Card,3,484,2026-01-24 04:00:00,1452,2026-01-26 04:00:00
+ORD-1557,Customer 698,Cookie,Cheese Bread,Ube,General Santos,Credit Card,4,139,2026-01-24 05:00:00,556,2026-01-27 05:00:00
+ORD-1558,Customer 575,Croissant,Blueberry Muffin,Caramel,Koronadal,Cash,2,225,2026-01-24 06:00:00,450,2026-01-26 06:00:00
+ORD-1559,Customer 190,Bread,Cheese Bread,Cheese,General Santos,Cash,10,70,2026-01-24 07:00:00,700,2026-01-25 07:00:00
+ORD-1560,Customer 125,Brownie,Glazed Donut,Strawberry,Davao,Credit Card,3,103,2026-01-24 08:00:00,309,2026-01-27 08:00:00
+ORD-1561,Customer 150,Bread,Almond Croissant,Ube,Tacurong,Bank Transfer,5,233,2026-01-24 09:00:00,1165,2026-01-27 09:00:00
+ORD-1562,Customer 314,Cookie,Chocolate Cake,Chocolate,Davao,GCash,5,408,2026-01-24 10:00:00,2040,2026-01-25 10:00:00
+ORD-1563,Customer 570,Bread,Chocolate Cake,Vanilla,Tacurong,Bank Transfer,6,271,2026-01-24 11:00:00,1626,2026-01-25 11:00:00
+ORD-1564,Customer 342,Cookie,Blueberry Muffin,Blueberry,Cotabato,Bank Transfer,7,364,2026-01-24 12:00:00,2548,2026-01-27 12:00:00
+ORD-1565,Customer 305,Cake,Glazed Donut,Chocolate,Koronadal,Cash,7,377,2026-01-24 13:00:00,2639,2026-01-25 13:00:00
+ORD-1566,Customer 692,Cookie,Butter Cookie,Cheese,Cotabato,GCash,1,228,2026-01-24 14:00:00,228,2026-01-26 14:00:00
+ORD-1567,Customer 682,Cookie,Glazed Donut,Blueberry,Cotabato,Bank Transfer,2,325,2026-01-24 15:00:00,650,2026-01-25 15:00:00
+ORD-1568,Customer 838,Donut,Chocolate Cake,Vanilla,Davao,Cash,9,161,2026-01-24 16:00:00,1449,2026-01-25 16:00:00
+ORD-1569,Customer 783,Cookie,Chocolate Cake,Vanilla,Koronadal,Bank Transfer,10,273,2026-01-24 17:00:00,2730,2026-01-27 17:00:00
+ORD-1570,Customer 54,Cookie,Almond Croissant,Strawberry,Tacurong,Bank Transfer,2,263,2026-01-24 18:00:00,526,2026-01-26 18:00:00
+ORD-1571,Customer 444,Croissant,Glazed Donut,Blueberry,Tacurong,Cash,6,108,2026-01-24 19:00:00,648,2026-01-25 19:00:00
+ORD-1572,Customer 613,Cake,Glazed Donut,Strawberry,General Santos,Cash,1,376,2026-01-24 20:00:00,376,2026-01-26 20:00:00
+ORD-1573,Customer 993,Brownie,Chocolate Cake,Chocolate,Tacurong,Cash,3,442,2026-01-24 21:00:00,1326,2026-01-26 21:00:00
+ORD-1574,Customer 264,Donut,Butter Cookie,Caramel,Davao,GCash,2,158,2026-01-24 22:00:00,316,2026-01-26 22:00:00
+ORD-1575,Customer 53,Croissant,Blueberry Muffin,Caramel,Cotabato,Bank Transfer,3,434,2026-01-24 23:00:00,1302,2026-01-27 23:00:00
+ORD-1576,Customer 572,Muffin,Fudge Brownie,Caramel,Cotabato,Cash,5,206,2026-01-25 00:00:00,1030,2026-01-26 00:00:00
+ORD-1577,Customer 620,Cake,Blueberry Muffin,Blueberry,Cotabato,Credit Card,10,240,2026-01-25 01:00:00,2400,2026-01-28 01:00:00
+ORD-1578,Customer 5,Cake,Glazed Donut,Caramel,Koronadal,Bank Transfer,6,249,2026-01-25 02:00:00,1494,2026-01-26 02:00:00
+ORD-1579,Customer 103,Muffin,Blueberry Muffin,Chocolate,Tacurong,Credit Card,9,361,2026-01-25 03:00:00,3249,2026-01-26 03:00:00
+ORD-1580,Customer 196,Brownie,Chocolate Cake,Strawberry,Davao,GCash,10,245,2026-01-25 04:00:00,2450,2026-01-28 04:00:00
+ORD-1581,Customer 774,Cookie,Chocolate Cake,Blueberry,Koronadal,Cash,4,84,2026-01-25 05:00:00,336,2026-01-27 05:00:00
+ORD-1582,Customer 877,Croissant,Glazed Donut,Strawberry,General Santos,Credit Card,7,428,2026-01-25 06:00:00,2996,2026-01-27 06:00:00
+ORD-1583,Customer 992,Bread,Glazed Donut,Blueberry,Davao,GCash,6,436,2026-01-25 07:00:00,2616,2026-01-26 07:00:00
+ORD-1584,Customer 884,Donut,Fudge Brownie,Strawberry,Davao,Cash,2,295,2026-01-25 08:00:00,590,2026-01-28 08:00:00
+ORD-1585,Customer 350,Bread,Fudge Brownie,Vanilla,Davao,Credit Card,10,286,2026-01-25 09:00:00,2860,2026-01-27 09:00:00
+ORD-1586,Customer 47,Muffin,Almond Croissant,Strawberry,Cotabato,Credit Card,8,153,2026-01-25 10:00:00,1224,2026-01-27 10:00:00
+ORD-1587,Customer 867,Cake,Glazed Donut,Caramel,Davao,GCash,7,56,2026-01-25 11:00:00,392,2026-01-26 11:00:00
+ORD-1588,Customer 823,Brownie,Butter Cookie,Vanilla,Tacurong,Cash,7,332,2026-01-25 12:00:00,2324,2026-01-26 12:00:00
+ORD-1589,Customer 936,Cake,Blueberry Muffin,Strawberry,Davao,Cash,8,50,2026-01-25 13:00:00,400,2026-01-28 13:00:00
+ORD-1590,Customer 820,Donut,Glazed Donut,Blueberry,Cotabato,Credit Card,1,268,2026-01-25 14:00:00,268,2026-01-26 14:00:00
+ORD-1591,Customer 656,Cake,Cheese Bread,Blueberry,Davao,Credit Card,1,279,2026-01-25 15:00:00,279,2026-01-27 15:00:00
+ORD-1592,Customer 269,Cake,Almond Croissant,Blueberry,General Santos,Credit Card,8,221,2026-01-25 16:00:00,1768,2026-01-27 16:00:00
+ORD-1593,Customer 370,Donut,Cheese Bread,Cheese,General Santos,Cash,4,136,2026-01-25 17:00:00,544,2026-01-27 17:00:00
+ORD-1594,Customer 636,Croissant,Chocolate Cake,Chocolate,Cotabato,GCash,5,90,2026-01-25 18:00:00,450,2026-01-27 18:00:00
+ORD-1595,Customer 106,Croissant,Fudge Brownie,Blueberry,Tacurong,GCash,8,172,2026-01-25 19:00:00,1376,2026-01-28 19:00:00
+ORD-1596,Customer 670,Donut,Blueberry Muffin,Vanilla,Tacurong,Cash,5,380,2026-01-25 20:00:00,1900,2026-01-28 20:00:00
+ORD-1597,Customer 659,Brownie,Glazed Donut,Blueberry,Koronadal,Bank Transfer,10,347,2026-01-25 21:00:00,3470,2026-01-26 21:00:00
+ORD-1598,Customer 657,Muffin,Cheese Bread,Cheese,Cotabato,GCash,4,422,2026-01-25 22:00:00,1688,2026-01-26 22:00:00
+ORD-1599,Customer 120,Cake,Blueberry Muffin,Caramel,Davao,Credit Card,6,466,2026-01-25 23:00:00,2796,2026-01-26 23:00:00
+ORD-1600,Customer 831,Brownie,Chocolate Cake,Vanilla,Cotabato,Bank Transfer,5,227,2026-01-26 00:00:00,1135,2026-01-29 00:00:00
+ORD-1601,Customer 787,Cake,Fudge Brownie,Cheese,Koronadal,Bank Transfer,7,112,2026-01-26 01:00:00,784,2026-01-28 01:00:00
+ORD-1602,Customer 604,Muffin,Butter Cookie,Caramel,Cotabato,GCash,10,214,2026-01-26 02:00:00,2140,2026-01-27 02:00:00
+ORD-1603,Customer 58,Croissant,Almond Croissant,Ube,Cotabato,Bank Transfer,7,236,2026-01-26 03:00:00,1652,2026-01-28 03:00:00
+ORD-1604,Customer 951,Brownie,Blueberry Muffin,Ube,Koronadal,Bank Transfer,4,432,2026-01-26 04:00:00,1728,2026-01-27 04:00:00
+ORD-1605,Customer 346,Cookie,Blueberry Muffin,Vanilla,Tacurong,GCash,5,258,2026-01-26 05:00:00,1290,2026-01-27 05:00:00
+ORD-1606,Customer 741,Cookie,Butter Cookie,Strawberry,Davao,GCash,3,276,2026-01-26 06:00:00,828,2026-01-27 06:00:00
+ORD-1607,Customer 474,Cookie,Blueberry Muffin,Chocolate,Koronadal,Bank Transfer,4,481,2026-01-26 07:00:00,1924,2026-01-27 07:00:00
+ORD-1608,Customer 117,Croissant,Chocolate Cake,Chocolate,General Santos,Credit Card,4,438,2026-01-26 08:00:00,1752,2026-01-27 08:00:00
+ORD-1609,Customer 830,Croissant,Chocolate Cake,Cheese,Tacurong,Cash,3,97,2026-01-26 09:00:00,291,2026-01-28 09:00:00
+ORD-1610,Customer 791,Muffin,Butter Cookie,Caramel,General Santos,Bank Transfer,10,273,2026-01-26 10:00:00,2730,2026-01-27 10:00:00
+ORD-1611,Customer 127,Cake,Almond Croissant,Chocolate,Tacurong,Bank Transfer,5,52,2026-01-26 11:00:00,260,2026-01-28 11:00:00
+ORD-1612,Customer 393,Muffin,Glazed Donut,Caramel,Davao,Credit Card,5,421,2026-01-26 12:00:00,2105,2026-01-29 12:00:00
+ORD-1613,Customer 908,Muffin,Cheese Bread,Caramel,Davao,Bank Transfer,7,224,2026-01-26 13:00:00,1568,2026-01-27 13:00:00
+ORD-1614,Customer 641,Croissant,Glazed Donut,Cheese,Cotabato,Bank Transfer,4,495,2026-01-26 14:00:00,1980,2026-01-28 14:00:00
+ORD-1615,Customer 58,Cookie,Blueberry Muffin,Cheese,General Santos,Cash,4,148,2026-01-26 15:00:00,592,2026-01-29 15:00:00
+ORD-1616,Customer 634,Bread,Cheese Bread,Cheese,Tacurong,Cash,9,165,2026-01-26 16:00:00,1485,2026-01-29 16:00:00
+ORD-1617,Customer 513,Cake,Butter Cookie,Chocolate,Davao,Cash,6,319,2026-01-26 17:00:00,1914,2026-01-29 17:00:00
+ORD-1618,Customer 751,Croissant,Butter Cookie,Ube,Koronadal,GCash,4,496,2026-01-26 18:00:00,1984,2026-01-28 18:00:00
+ORD-1619,Customer 802,Cookie,Almond Croissant,Cheese,Davao,GCash,2,417,2026-01-26 19:00:00,834,2026-01-27 19:00:00
+ORD-1620,Customer 96,Brownie,Cheese Bread,Chocolate,Koronadal,Cash,6,302,2026-01-26 20:00:00,1812,2026-01-27 20:00:00
+ORD-1621,Customer 638,Bread,Chocolate Cake,Cheese,Tacurong,Cash,2,366,2026-01-26 21:00:00,732,2026-01-28 21:00:00
+ORD-1622,Customer 118,Bread,Cheese Bread,Blueberry,Davao,GCash,5,464,2026-01-26 22:00:00,2320,2026-01-27 22:00:00
+ORD-1623,Customer 560,Croissant,Blueberry Muffin,Caramel,Davao,Credit Card,6,144,2026-01-26 23:00:00,864,2026-01-28 23:00:00
+ORD-1624,Customer 601,Donut,Chocolate Cake,Cheese,Tacurong,Bank Transfer,4,322,2026-01-27 00:00:00,1288,2026-01-28 00:00:00
+ORD-1625,Customer 488,Cake,Fudge Brownie,Vanilla,Davao,Bank Transfer,3,429,2026-01-27 01:00:00,1287,2026-01-30 01:00:00
+ORD-1626,Customer 237,Bread,Fudge Brownie,Caramel,Koronadal,Cash,7,73,2026-01-27 02:00:00,511,2026-01-28 02:00:00
+ORD-1627,Customer 885,Croissant,Fudge Brownie,Caramel,Davao,Credit Card,2,165,2026-01-27 03:00:00,330,2026-01-29 03:00:00
+ORD-1628,Customer 897,Croissant,Butter Cookie,Cheese,General Santos,GCash,6,200,2026-01-27 04:00:00,1200,2026-01-29 04:00:00
+ORD-1629,Customer 272,Cookie,Cheese Bread,Ube,Cotabato,Cash,4,387,2026-01-27 05:00:00,1548,2026-01-30 05:00:00
+ORD-1630,Customer 189,Brownie,Fudge Brownie,Strawberry,Koronadal,Credit Card,6,99,2026-01-27 06:00:00,594,2026-01-29 06:00:00
+ORD-1631,Customer 999,Donut,Glazed Donut,Ube,General Santos,Credit Card,4,255,2026-01-27 07:00:00,1020,2026-01-28 07:00:00
+ORD-1632,Customer 704,Cake,Almond Croissant,Cheese,Tacurong,Credit Card,4,384,2026-01-27 08:00:00,1536,2026-01-28 08:00:00
+ORD-1633,Customer 447,Muffin,Glazed Donut,Caramel,Koronadal,GCash,4,128,2026-01-27 09:00:00,512,2026-01-30 09:00:00
+ORD-1634,Customer 581,Brownie,Fudge Brownie,Vanilla,Cotabato,GCash,9,119,2026-01-27 10:00:00,1071,2026-01-29 10:00:00
+ORD-1635,Customer 790,Brownie,Almond Croissant,Caramel,Cotabato,Bank Transfer,7,76,2026-01-27 11:00:00,532,2026-01-30 11:00:00
+ORD-1636,Customer 861,Cookie,Blueberry Muffin,Ube,Tacurong,Bank Transfer,3,320,2026-01-27 12:00:00,960,2026-01-28 12:00:00
+ORD-1637,Customer 247,Bread,Glazed Donut,Vanilla,Tacurong,Credit Card,3,99,2026-01-27 13:00:00,297,2026-01-30 13:00:00
+ORD-1638,Customer 963,Bread,Cheese Bread,Chocolate,Koronadal,Credit Card,6,341,2026-01-27 14:00:00,2046,2026-01-29 14:00:00
+ORD-1639,Customer 76,Cookie,Cheese Bread,Blueberry,Davao,GCash,6,296,2026-01-27 15:00:00,1776,2026-01-30 15:00:00
+ORD-1640,Customer 154,Croissant,Glazed Donut,Caramel,Tacurong,Bank Transfer,4,313,2026-01-27 16:00:00,1252,2026-01-29 16:00:00
+ORD-1641,Customer 656,Bread,Fudge Brownie,Cheese,Davao,Credit Card,9,128,2026-01-27 17:00:00,1152,2026-01-29 17:00:00
+ORD-1642,Customer 435,Donut,Cheese Bread,Chocolate,General Santos,Bank Transfer,4,436,2026-01-27 18:00:00,1744,2026-01-28 18:00:00
+ORD-1643,Customer 997,Cake,Blueberry Muffin,Blueberry,Cotabato,Bank Transfer,9,239,2026-01-27 19:00:00,2151,2026-01-28 19:00:00
+ORD-1644,Customer 86,Brownie,Chocolate Cake,Cheese,Davao,Credit Card,4,96,2026-01-27 20:00:00,384,2026-01-28 20:00:00
+ORD-1645,Customer 697,Brownie,Fudge Brownie,Strawberry,Cotabato,GCash,2,410,2026-01-27 21:00:00,820,2026-01-29 21:00:00
+ORD-1646,Customer 285,Donut,Blueberry Muffin,Cheese,Davao,Credit Card,2,403,2026-01-27 22:00:00,806,2026-01-30 22:00:00
+ORD-1647,Customer 974,Bread,Almond Croissant,Vanilla,General Santos,Credit Card,5,401,2026-01-27 23:00:00,2005,2026-01-29 23:00:00
+ORD-1648,Customer 220,Brownie,Blueberry Muffin,Vanilla,Tacurong,Bank Transfer,4,238,2026-01-28 00:00:00,952,2026-01-29 00:00:00
+ORD-1649,Customer 69,Muffin,Fudge Brownie,Strawberry,General Santos,Credit Card,7,465,2026-01-28 01:00:00,3255,2026-01-29 01:00:00
+ORD-1650,Customer 47,Cake,Almond Croissant,Chocolate,Tacurong,GCash,5,305,2026-01-28 02:00:00,1525,2026-01-31 02:00:00
+ORD-1651,Customer 94,Cake,Fudge Brownie,Blueberry,Tacurong,Credit Card,6,271,2026-01-28 03:00:00,1626,2026-01-29 03:00:00
+ORD-1652,Customer 750,Brownie,Cheese Bread,Cheese,Cotabato,GCash,10,421,2026-01-28 04:00:00,4210,2026-01-29 04:00:00
+ORD-1653,Customer 958,Cookie,Chocolate Cake,Vanilla,General Santos,GCash,4,290,2026-01-28 05:00:00,1160,2026-01-29 05:00:00
+ORD-1654,Customer 453,Brownie,Fudge Brownie,Chocolate,Davao,Bank Transfer,2,318,2026-01-28 06:00:00,636,2026-01-31 06:00:00
+ORD-1655,Customer 204,Cookie,Fudge Brownie,Strawberry,General Santos,Cash,10,50,2026-01-28 07:00:00,500,2026-01-30 07:00:00
+ORD-1656,Customer 912,Brownie,Cheese Bread,Ube,Cotabato,Cash,9,83,2026-01-28 08:00:00,747,2026-01-29 08:00:00
+ORD-1657,Customer 218,Muffin,Butter Cookie,Caramel,Tacurong,Bank Transfer,10,495,2026-01-28 09:00:00,4950,2026-01-31 09:00:00
+ORD-1658,Customer 474,Croissant,Cheese Bread,Ube,Cotabato,Credit Card,7,128,2026-01-28 10:00:00,896,2026-01-29 10:00:00
+ORD-1659,Customer 432,Cake,Almond Croissant,Ube,Koronadal,Bank Transfer,4,285,2026-01-28 11:00:00,1140,2026-01-31 11:00:00
+ORD-1660,Customer 341,Brownie,Cheese Bread,Vanilla,Koronadal,GCash,3,383,2026-01-28 12:00:00,1149,2026-01-29 12:00:00
+ORD-1661,Customer 551,Muffin,Cheese Bread,Strawberry,Davao,Cash,10,426,2026-01-28 13:00:00,4260,2026-01-31 13:00:00
+ORD-1662,Customer 612,Cookie,Chocolate Cake,Cheese,Cotabato,Bank Transfer,3,398,2026-01-28 14:00:00,1194,2026-01-29 14:00:00
+ORD-1663,Customer 289,Cookie,Cheese Bread,Ube,Davao,Credit Card,9,147,2026-01-28 15:00:00,1323,2026-01-30 15:00:00
+ORD-1664,Customer 254,Cake,Fudge Brownie,Ube,Davao,Bank Transfer,5,131,2026-01-28 16:00:00,655,2026-01-29 16:00:00
+ORD-1665,Customer 734,Donut,Chocolate Cake,Blueberry,Koronadal,Cash,3,464,2026-01-28 17:00:00,1392,2026-01-31 17:00:00
+ORD-1666,Customer 357,Brownie,Glazed Donut,Vanilla,Davao,Bank Transfer,5,241,2026-01-28 18:00:00,1205,2026-01-29 18:00:00
+ORD-1667,Customer 23,Bread,Butter Cookie,Vanilla,Koronadal,Bank Transfer,2,302,2026-01-28 19:00:00,604,2026-01-30 19:00:00
+ORD-1668,Customer 762,Cookie,Chocolate Cake,Cheese,Tacurong,Cash,4,458,2026-01-28 20:00:00,1832,2026-01-29 20:00:00
+ORD-1669,Customer 522,Croissant,Almond Croissant,Caramel,Cotabato,GCash,10,87,2026-01-28 21:00:00,870,2026-01-31 21:00:00
+ORD-1670,Customer 758,Croissant,Glazed Donut,Chocolate,Davao,GCash,2,63,2026-01-28 22:00:00,126,2026-01-31 22:00:00
+ORD-1671,Customer 837,Cookie,Chocolate Cake,Blueberry,Koronadal,Cash,2,441,2026-01-28 23:00:00,882,2026-01-30 23:00:00
+ORD-1672,Customer 100,Donut,Chocolate Cake,Vanilla,General Santos,Bank Transfer,8,396,2026-01-29 00:00:00,3168,2026-02-01 00:00:00
+ORD-1673,Customer 802,Donut,Butter Cookie,Blueberry,Davao,Cash,1,359,2026-01-29 01:00:00,359,2026-01-30 01:00:00
+ORD-1674,Customer 180,Muffin,Fudge Brownie,Vanilla,Tacurong,GCash,7,435,2026-01-29 02:00:00,3045,2026-01-30 02:00:00
+ORD-1675,Customer 223,Croissant,Almond Croissant,Blueberry,Tacurong,Credit Card,5,258,2026-01-29 03:00:00,1290,2026-01-30 03:00:00
+ORD-1676,Customer 906,Muffin,Blueberry Muffin,Strawberry,General Santos,Bank Transfer,8,406,2026-01-29 04:00:00,3248,2026-02-01 04:00:00
+ORD-1677,Customer 762,Croissant,Blueberry Muffin,Ube,Koronadal,GCash,1,138,2026-01-29 05:00:00,138,2026-01-30 05:00:00
+ORD-1678,Customer 659,Brownie,Chocolate Cake,Vanilla,Davao,Bank Transfer,7,105,2026-01-29 06:00:00,735,2026-01-30 06:00:00
+ORD-1679,Customer 442,Brownie,Cheese Bread,Blueberry,Koronadal,Cash,5,143,2026-01-29 07:00:00,715,2026-01-30 07:00:00
+ORD-1680,Customer 608,Bread,Almond Croissant,Chocolate,Tacurong,Credit Card,4,142,2026-01-29 08:00:00,568,2026-01-31 08:00:00
+ORD-1681,Customer 769,Brownie,Glazed Donut,Strawberry,Koronadal,Cash,7,389,2026-01-29 09:00:00,2723,2026-02-01 09:00:00
+ORD-1682,Customer 325,Bread,Cheese Bread,Strawberry,Tacurong,Credit Card,10,134,2026-01-29 10:00:00,1340,2026-02-01 10:00:00
+ORD-1683,Customer 516,Brownie,Cheese Bread,Chocolate,Koronadal,Bank Transfer,2,494,2026-01-29 11:00:00,988,2026-02-01 11:00:00
+ORD-1684,Customer 16,Cake,Almond Croissant,Blueberry,General Santos,Bank Transfer,1,294,2026-01-29 12:00:00,294,2026-01-31 12:00:00
+ORD-1685,Customer 792,Brownie,Fudge Brownie,Cheese,Cotabato,Cash,1,71,2026-01-29 13:00:00,71,2026-02-01 13:00:00
+ORD-1686,Customer 336,Muffin,Chocolate Cake,Chocolate,General Santos,Credit Card,1,340,2026-01-29 14:00:00,340,2026-01-31 14:00:00
+ORD-1687,Customer 759,Cookie,Chocolate Cake,Blueberry,General Santos,Credit Card,5,321,2026-01-29 15:00:00,1605,2026-01-31 15:00:00
+ORD-1688,Customer 258,Muffin,Chocolate Cake,Chocolate,Cotabato,Bank Transfer,10,355,2026-01-29 16:00:00,3550,2026-02-01 16:00:00
+ORD-1689,Customer 497,Cookie,Chocolate Cake,Chocolate,Cotabato,Cash,7,171,2026-01-29 17:00:00,1197,2026-01-30 17:00:00
+ORD-1690,Customer 988,Donut,Blueberry Muffin,Vanilla,Davao,Credit Card,2,177,2026-01-29 18:00:00,354,2026-01-30 18:00:00
+ORD-1691,Customer 896,Muffin,Chocolate Cake,Blueberry,Davao,Bank Transfer,10,162,2026-01-29 19:00:00,1620,2026-02-01 19:00:00
+ORD-1692,Customer 160,Donut,Blueberry Muffin,Cheese,General Santos,GCash,8,476,2026-01-29 20:00:00,3808,2026-02-01 20:00:00
+ORD-1693,Customer 475,Bread,Blueberry Muffin,Ube,General Santos,Cash,4,322,2026-01-29 21:00:00,1288,2026-01-31 21:00:00
+ORD-1694,Customer 852,Bread,Fudge Brownie,Vanilla,Tacurong,GCash,3,385,2026-01-29 22:00:00,1155,2026-02-01 22:00:00
+ORD-1695,Customer 664,Cake,Chocolate Cake,Chocolate,Tacurong,Cash,10,491,2026-01-29 23:00:00,4910,2026-01-31 23:00:00
+ORD-1696,Customer 908,Brownie,Butter Cookie,Ube,Davao,Bank Transfer,8,179,2026-01-30 00:00:00,1432,2026-02-02 00:00:00
+ORD-1697,Customer 690,Muffin,Glazed Donut,Caramel,Davao,Credit Card,2,181,2026-01-30 01:00:00,362,2026-01-31 01:00:00
+ORD-1698,Customer 675,Donut,Cheese Bread,Ube,Tacurong,Credit Card,3,134,2026-01-30 02:00:00,402,2026-01-31 02:00:00
+ORD-1699,Customer 380,Cookie,Blueberry Muffin,Chocolate,Tacurong,Credit Card,3,472,2026-01-30 03:00:00,1416,2026-02-02 03:00:00
+ORD-1700,Customer 545,Bread,Almond Croissant,Chocolate,Koronadal,Cash,10,399,2026-01-30 04:00:00,3990,2026-02-01 04:00:00
+ORD-1701,Customer 929,Brownie,Almond Croissant,Blueberry,Koronadal,Bank Transfer,1,439,2026-01-30 05:00:00,439,2026-01-31 05:00:00
+ORD-1702,Customer 957,Bread,Glazed Donut,Blueberry,Tacurong,GCash,6,130,2026-01-30 06:00:00,780,2026-02-01 06:00:00
+ORD-1703,Customer 691,Cookie,Almond Croissant,Vanilla,Koronadal,Bank Transfer,2,374,2026-01-30 07:00:00,748,2026-02-02 07:00:00
+ORD-1704,Customer 427,Brownie,Butter Cookie,Cheese,Cotabato,GCash,1,118,2026-01-30 08:00:00,118,2026-02-02 08:00:00
+ORD-1705,Customer 613,Brownie,Almond Croissant,Vanilla,Davao,Cash,2,197,2026-01-30 09:00:00,394,2026-01-31 09:00:00
+ORD-1706,Customer 268,Donut,Cheese Bread,Strawberry,Davao,Cash,6,497,2026-01-30 10:00:00,2982,2026-02-02 10:00:00
+ORD-1707,Customer 835,Donut,Cheese Bread,Chocolate,Tacurong,GCash,4,65,2026-01-30 11:00:00,260,2026-01-31 11:00:00
+ORD-1708,Customer 577,Muffin,Blueberry Muffin,Ube,General Santos,GCash,6,356,2026-01-30 12:00:00,2136,2026-02-01 12:00:00
+ORD-1709,Customer 417,Muffin,Chocolate Cake,Caramel,Tacurong,GCash,9,154,2026-01-30 13:00:00,1386,2026-01-31 13:00:00
+ORD-1710,Customer 168,Croissant,Fudge Brownie,Chocolate,Koronadal,Bank Transfer,10,214,2026-01-30 14:00:00,2140,2026-01-31 14:00:00
+ORD-1711,Customer 842,Croissant,Butter Cookie,Chocolate,General Santos,GCash,10,250,2026-01-30 15:00:00,2500,2026-02-01 15:00:00
+ORD-1712,Customer 43,Cake,Blueberry Muffin,Vanilla,Koronadal,Cash,8,246,2026-01-30 16:00:00,1968,2026-01-31 16:00:00
+ORD-1713,Customer 556,Bread,Butter Cookie,Caramel,Cotabato,Cash,1,475,2026-01-30 17:00:00,475,2026-01-31 17:00:00
+ORD-1714,Customer 285,Muffin,Chocolate Cake,Caramel,Koronadal,Credit Card,8,234,2026-01-30 18:00:00,1872,2026-02-02 18:00:00
+ORD-1715,Customer 397,Donut,Almond Croissant,Caramel,Cotabato,GCash,9,371,2026-01-30 19:00:00,3339,2026-02-01 19:00:00
+ORD-1716,Customer 12,Cookie,Almond Croissant,Vanilla,Cotabato,Bank Transfer,6,314,2026-01-30 20:00:00,1884,2026-01-31 20:00:00
+ORD-1717,Customer 607,Donut,Fudge Brownie,Chocolate,Koronadal,Bank Transfer,10,412,2026-01-30 21:00:00,4120,2026-02-01 21:00:00
+ORD-1718,Customer 302,Bread,Chocolate Cake,Vanilla,Koronadal,Bank Transfer,5,149,2026-01-30 22:00:00,745,2026-02-01 22:00:00
+ORD-1719,Customer 898,Croissant,Blueberry Muffin,Blueberry,Cotabato,Credit Card,6,391,2026-01-30 23:00:00,2346,2026-01-31 23:00:00
+ORD-1720,Customer 253,Donut,Fudge Brownie,Blueberry,General Santos,Cash,6,369,2026-01-31 00:00:00,2214,2026-02-03 00:00:00
+ORD-1721,Customer 499,Cake,Chocolate Cake,Vanilla,Cotabato,Bank Transfer,9,263,2026-01-31 01:00:00,2367,2026-02-02 01:00:00
+ORD-1722,Customer 754,Bread,Glazed Donut,Caramel,Davao,Cash,4,327,2026-01-31 02:00:00,1308,2026-02-01 02:00:00
+ORD-1723,Customer 35,Croissant,Cheese Bread,Chocolate,Cotabato,Credit Card,2,211,2026-01-31 03:00:00,422,2026-02-02 03:00:00
+ORD-1724,Customer 727,Cookie,Fudge Brownie,Vanilla,General Santos,GCash,9,488,2026-01-31 04:00:00,4392,2026-02-03 04:00:00
+ORD-1725,Customer 849,Croissant,Fudge Brownie,Vanilla,Davao,GCash,2,206,2026-01-31 05:00:00,412,2026-02-03 05:00:00
+ORD-1726,Customer 90,Brownie,Blueberry Muffin,Vanilla,Tacurong,GCash,10,471,2026-01-31 06:00:00,4710,2026-02-03 06:00:00
+ORD-1727,Customer 776,Cake,Butter Cookie,Strawberry,Tacurong,Bank Transfer,9,300,2026-01-31 07:00:00,2700,2026-02-01 07:00:00
+ORD-1728,Customer 605,Bread,Glazed Donut,Blueberry,General Santos,GCash,2,415,2026-01-31 08:00:00,830,2026-02-01 08:00:00
+ORD-1729,Customer 922,Cookie,Blueberry Muffin,Ube,Cotabato,Bank Transfer,8,146,2026-01-31 09:00:00,1168,2026-02-03 09:00:00
+ORD-1730,Customer 970,Cake,Chocolate Cake,Caramel,Koronadal,Credit Card,9,67,2026-01-31 10:00:00,603,2026-02-01 10:00:00
+ORD-1731,Customer 602,Croissant,Chocolate Cake,Cheese,General Santos,Credit Card,10,376,2026-01-31 11:00:00,3760,2026-02-03 11:00:00
+ORD-1732,Customer 418,Cake,Chocolate Cake,Ube,Davao,Bank Transfer,9,498,2026-01-31 12:00:00,4482,2026-02-01 12:00:00
+ORD-1733,Customer 115,Bread,Chocolate Cake,Caramel,Davao,Cash,10,432,2026-01-31 13:00:00,4320,2026-02-03 13:00:00
+ORD-1734,Customer 617,Muffin,Butter Cookie,Cheese,Tacurong,GCash,9,146,2026-01-31 14:00:00,1314,2026-02-02 14:00:00
+ORD-1735,Customer 903,Cake,Glazed Donut,Strawberry,Davao,GCash,2,50,2026-01-31 15:00:00,100,2026-02-03 15:00:00
+ORD-1736,Customer 196,Brownie,Almond Croissant,Vanilla,General Santos,GCash,4,265,2026-01-31 16:00:00,1060,2026-02-03 16:00:00
+ORD-1737,Customer 826,Cake,Cheese Bread,Strawberry,Davao,Bank Transfer,7,181,2026-01-31 17:00:00,1267,2026-02-01 17:00:00
+ORD-1738,Customer 501,Croissant,Butter Cookie,Strawberry,General Santos,Credit Card,2,309,2026-01-31 18:00:00,618,2026-02-01 18:00:00
+ORD-1739,Customer 626,Croissant,Butter Cookie,Ube,Koronadal,GCash,1,174,2026-01-31 19:00:00,174,2026-02-01 19:00:00
+ORD-1740,Customer 493,Cookie,Almond Croissant,Chocolate,Tacurong,Credit Card,3,131,2026-01-31 20:00:00,393,2026-02-01 20:00:00
+ORD-1741,Customer 75,Croissant,Almond Croissant,Ube,Davao,GCash,4,332,2026-01-31 21:00:00,1328,2026-02-01 21:00:00
+ORD-1742,Customer 413,Donut,Cheese Bread,Blueberry,General Santos,GCash,8,220,2026-01-31 22:00:00,1760,2026-02-01 22:00:00
+ORD-1743,Customer 376,Bread,Cheese Bread,Cheese,Cotabato,Bank Transfer,6,108,2026-01-31 23:00:00,648,2026-02-02 23:00:00
+ORD-1744,Customer 420,Bread,Almond Croissant,Vanilla,Tacurong,Cash,2,81,2026-02-01 00:00:00,162,2026-02-04 00:00:00
+ORD-1745,Customer 729,Muffin,Chocolate Cake,Ube,Koronadal,Bank Transfer,9,210,2026-02-01 01:00:00,1890,2026-02-04 01:00:00
+ORD-1746,Customer 277,Muffin,Butter Cookie,Cheese,General Santos,GCash,2,333,2026-02-01 02:00:00,666,2026-02-04 02:00:00
+ORD-1747,Customer 761,Bread,Blueberry Muffin,Caramel,Koronadal,GCash,5,155,2026-02-01 03:00:00,775,2026-02-03 03:00:00
+ORD-1748,Customer 676,Brownie,Cheese Bread,Cheese,Koronadal,Cash,4,154,2026-02-01 04:00:00,616,2026-02-04 04:00:00
+ORD-1749,Customer 394,Muffin,Cheese Bread,Caramel,Davao,Credit Card,7,488,2026-02-01 05:00:00,3416,2026-02-03 05:00:00
+ORD-1750,Customer 869,Cookie,Almond Croissant,Ube,Davao,Credit Card,8,277,2026-02-01 06:00:00,2216,2026-02-03 06:00:00
+ORD-1751,Customer 457,Croissant,Glazed Donut,Blueberry,General Santos,GCash,5,237,2026-02-01 07:00:00,1185,2026-02-03 07:00:00
+ORD-1752,Customer 920,Bread,Blueberry Muffin,Ube,Cotabato,Credit Card,10,119,2026-02-01 08:00:00,1190,2026-02-04 08:00:00
+ORD-1753,Customer 192,Muffin,Blueberry Muffin,Caramel,General Santos,GCash,5,367,2026-02-01 09:00:00,1835,2026-02-03 09:00:00
+ORD-1754,Customer 739,Bread,Cheese Bread,Cheese,Cotabato,Cash,2,339,2026-02-01 10:00:00,678,2026-02-04 10:00:00
+ORD-1755,Customer 689,Donut,Chocolate Cake,Cheese,Koronadal,Cash,8,136,2026-02-01 11:00:00,1088,2026-02-04 11:00:00
+ORD-1756,Customer 99,Cake,Glazed Donut,Caramel,Tacurong,GCash,2,419,2026-02-01 12:00:00,838,2026-02-02 12:00:00
+ORD-1757,Customer 548,Croissant,Blueberry Muffin,Strawberry,General Santos,Cash,10,411,2026-02-01 13:00:00,4110,2026-02-02 13:00:00
+ORD-1758,Customer 978,Bread,Cheese Bread,Blueberry,General Santos,Bank Transfer,6,105,2026-02-01 14:00:00,630,2026-02-03 14:00:00
+ORD-1759,Customer 999,Cake,Blueberry Muffin,Chocolate,Cotabato,Bank Transfer,8,162,2026-02-01 15:00:00,1296,2026-02-03 15:00:00
+ORD-1760,Customer 96,Muffin,Fudge Brownie,Vanilla,Koronadal,Cash,6,62,2026-02-01 16:00:00,372,2026-02-04 16:00:00
+ORD-1761,Customer 664,Cake,Glazed Donut,Cheese,Koronadal,GCash,4,489,2026-02-01 17:00:00,1956,2026-02-03 17:00:00
+ORD-1762,Customer 663,Croissant,Glazed Donut,Vanilla,Cotabato,GCash,4,67,2026-02-01 18:00:00,268,2026-02-03 18:00:00
+ORD-1763,Customer 190,Bread,Fudge Brownie,Chocolate,Koronadal,Cash,6,231,2026-02-01 19:00:00,1386,2026-02-04 19:00:00
+ORD-1764,Customer 736,Donut,Butter Cookie,Ube,Davao,Credit Card,4,162,2026-02-01 20:00:00,648,2026-02-03 20:00:00
+ORD-1765,Customer 37,Brownie,Fudge Brownie,Vanilla,Tacurong,Bank Transfer,8,278,2026-02-01 21:00:00,2224,2026-02-03 21:00:00
+ORD-1766,Customer 780,Muffin,Almond Croissant,Chocolate,General Santos,Credit Card,9,220,2026-02-01 22:00:00,1980,2026-02-04 22:00:00
+ORD-1767,Customer 369,Bread,Almond Croissant,Caramel,Tacurong,GCash,1,344,2026-02-01 23:00:00,344,2026-02-04 23:00:00
+ORD-1768,Customer 695,Croissant,Cheese Bread,Strawberry,General Santos,GCash,4,238,2026-02-02 00:00:00,952,2026-02-03 00:00:00
+ORD-1769,Customer 525,Muffin,Glazed Donut,Cheese,Davao,Credit Card,4,475,2026-02-02 01:00:00,1900,2026-02-05 01:00:00
+ORD-1770,Customer 279,Cookie,Butter Cookie,Chocolate,Koronadal,Cash,2,128,2026-02-02 02:00:00,256,2026-02-03 02:00:00
+ORD-1771,Customer 217,Cake,Butter Cookie,Vanilla,Cotabato,Credit Card,6,195,2026-02-02 03:00:00,1170,2026-02-04 03:00:00
+ORD-1772,Customer 867,Brownie,Blueberry Muffin,Cheese,Davao,Credit Card,3,456,2026-02-02 04:00:00,1368,2026-02-05 04:00:00
+ORD-1773,Customer 873,Croissant,Blueberry Muffin,Strawberry,Tacurong,Bank Transfer,7,231,2026-02-02 05:00:00,1617,2026-02-05 05:00:00
+ORD-1774,Customer 798,Cookie,Fudge Brownie,Caramel,Cotabato,Bank Transfer,5,335,2026-02-02 06:00:00,1675,2026-02-05 06:00:00
+ORD-1775,Customer 273,Bread,Butter Cookie,Ube,Koronadal,Credit Card,4,299,2026-02-02 07:00:00,1196,2026-02-04 07:00:00
+ORD-1776,Customer 881,Donut,Fudge Brownie,Cheese,Davao,Credit Card,5,403,2026-02-02 08:00:00,2015,2026-02-03 08:00:00
+ORD-1777,Customer 62,Muffin,Fudge Brownie,Ube,Cotabato,GCash,8,363,2026-02-02 09:00:00,2904,2026-02-04 09:00:00
+ORD-1778,Customer 596,Cake,Blueberry Muffin,Chocolate,Davao,Bank Transfer,3,245,2026-02-02 10:00:00,735,2026-02-04 10:00:00
+ORD-1779,Customer 880,Muffin,Glazed Donut,Strawberry,Davao,Bank Transfer,7,372,2026-02-02 11:00:00,2604,2026-02-05 11:00:00
+ORD-1780,Customer 729,Brownie,Fudge Brownie,Vanilla,Koronadal,GCash,6,120,2026-02-02 12:00:00,720,2026-02-03 12:00:00
+ORD-1781,Customer 342,Bread,Chocolate Cake,Strawberry,General Santos,Cash,1,297,2026-02-02 13:00:00,297,2026-02-04 13:00:00
+ORD-1782,Customer 397,Muffin,Glazed Donut,Strawberry,Cotabato,Bank Transfer,7,195,2026-02-02 14:00:00,1365,2026-02-05 14:00:00
+ORD-1783,Customer 699,Cake,Butter Cookie,Blueberry,Koronadal,Bank Transfer,7,155,2026-02-02 15:00:00,1085,2026-02-04 15:00:00
+ORD-1784,Customer 19,Bread,Butter Cookie,Strawberry,Davao,Cash,1,312,2026-02-02 16:00:00,312,2026-02-04 16:00:00
+ORD-1785,Customer 177,Muffin,Fudge Brownie,Strawberry,Koronadal,Bank Transfer,9,345,2026-02-02 17:00:00,3105,2026-02-05 17:00:00
+ORD-1786,Customer 612,Donut,Glazed Donut,Cheese,General Santos,Bank Transfer,6,119,2026-02-02 18:00:00,714,2026-02-05 18:00:00
+ORD-1787,Customer 396,Croissant,Blueberry Muffin,Vanilla,Cotabato,Cash,2,242,2026-02-02 19:00:00,484,2026-02-03 19:00:00
+ORD-1788,Customer 445,Bread,Blueberry Muffin,Cheese,General Santos,Cash,5,117,2026-02-02 20:00:00,585,2026-02-04 20:00:00
+ORD-1789,Customer 233,Croissant,Almond Croissant,Cheese,Tacurong,Credit Card,4,354,2026-02-02 21:00:00,1416,2026-02-05 21:00:00
+ORD-1790,Customer 915,Bread,Butter Cookie,Chocolate,Cotabato,GCash,7,101,2026-02-02 22:00:00,707,2026-02-05 22:00:00
+ORD-1791,Customer 76,Donut,Cheese Bread,Cheese,General Santos,GCash,8,419,2026-02-02 23:00:00,3352,2026-02-03 23:00:00
+ORD-1792,Customer 265,Croissant,Almond Croissant,Blueberry,Davao,Cash,1,412,2026-02-03 00:00:00,412,2026-02-04 00:00:00
+ORD-1793,Customer 455,Cookie,Blueberry Muffin,Blueberry,Cotabato,Cash,5,334,2026-02-03 01:00:00,1670,2026-02-06 01:00:00
+ORD-1794,Customer 796,Cake,Glazed Donut,Ube,Cotabato,Bank Transfer,3,454,2026-02-03 02:00:00,1362,2026-02-04 02:00:00
+ORD-1795,Customer 718,Cookie,Blueberry Muffin,Chocolate,Koronadal,Credit Card,1,383,2026-02-03 03:00:00,383,2026-02-06 03:00:00
+ORD-1796,Customer 735,Muffin,Glazed Donut,Ube,Davao,Credit Card,3,58,2026-02-03 04:00:00,174,2026-02-05 04:00:00
+ORD-1797,Customer 384,Donut,Almond Croissant,Ube,Tacurong,Cash,6,300,2026-02-03 05:00:00,1800,2026-02-04 05:00:00
+ORD-1798,Customer 564,Cookie,Butter Cookie,Caramel,General Santos,Bank Transfer,7,480,2026-02-03 06:00:00,3360,2026-02-05 06:00:00
+ORD-1799,Customer 851,Bread,Blueberry Muffin,Vanilla,Koronadal,Bank Transfer,8,381,2026-02-03 07:00:00,3048,2026-02-05 07:00:00
+ORD-1800,Customer 506,Muffin,Fudge Brownie,Vanilla,General Santos,GCash,4,347,2026-02-03 08:00:00,1388,2026-02-05 08:00:00
+ORD-1801,Customer 367,Muffin,Glazed Donut,Cheese,Tacurong,GCash,3,484,2026-02-03 09:00:00,1452,2026-02-06 09:00:00
+ORD-1802,Customer 144,Cookie,Butter Cookie,Cheese,Tacurong,Bank Transfer,5,233,2026-02-03 10:00:00,1165,2026-02-05 10:00:00
+ORD-1803,Customer 885,Cookie,Cheese Bread,Caramel,Cotabato,GCash,9,228,2026-02-03 11:00:00,2052,2026-02-05 11:00:00
+ORD-1804,Customer 69,Donut,Glazed Donut,Cheese,Tacurong,Cash,6,247,2026-02-03 12:00:00,1482,2026-02-05 12:00:00
+ORD-1805,Customer 99,Cake,Almond Croissant,Vanilla,General Santos,Bank Transfer,9,177,2026-02-03 13:00:00,1593,2026-02-06 13:00:00
+ORD-1806,Customer 396,Cookie,Cheese Bread,Ube,Davao,GCash,6,69,2026-02-03 14:00:00,414,2026-02-05 14:00:00
+ORD-1807,Customer 25,Brownie,Cheese Bread,Strawberry,Davao,Credit Card,2,460,2026-02-03 15:00:00,920,2026-02-05 15:00:00
+ORD-1808,Customer 948,Cookie,Chocolate Cake,Blueberry,Cotabato,Bank Transfer,5,471,2026-02-03 16:00:00,2355,2026-02-04 16:00:00
+ORD-1809,Customer 891,Croissant,Blueberry Muffin,Strawberry,General Santos,Bank Transfer,9,377,2026-02-03 17:00:00,3393,2026-02-06 17:00:00
+ORD-1810,Customer 469,Bread,Glazed Donut,Strawberry,General Santos,Credit Card,8,114,2026-02-03 18:00:00,912,2026-02-05 18:00:00
+ORD-1811,Customer 484,Brownie,Cheese Bread,Vanilla,Tacurong,Cash,7,231,2026-02-03 19:00:00,1617,2026-02-04 19:00:00
+ORD-1812,Customer 565,Brownie,Chocolate Cake,Strawberry,General Santos,Credit Card,1,290,2026-02-03 20:00:00,290,2026-02-06 20:00:00
+ORD-1813,Customer 151,Croissant,Almond Croissant,Caramel,Koronadal,Bank Transfer,4,418,2026-02-03 21:00:00,1672,2026-02-06 21:00:00
+ORD-1814,Customer 144,Croissant,Butter Cookie,Chocolate,Tacurong,Cash,7,73,2026-02-03 22:00:00,511,2026-02-06 22:00:00
+ORD-1815,Customer 569,Muffin,Fudge Brownie,Cheese,Koronadal,GCash,7,433,2026-02-03 23:00:00,3031,2026-02-06 23:00:00
+ORD-1816,Customer 39,Cake,Fudge Brownie,Chocolate,Cotabato,GCash,6,480,2026-02-04 00:00:00,2880,2026-02-07 00:00:00
+ORD-1817,Customer 109,Bread,Glazed Donut,Ube,Davao,GCash,8,132,2026-02-04 01:00:00,1056,2026-02-07 01:00:00
+ORD-1818,Customer 693,Donut,Cheese Bread,Blueberry,Cotabato,Bank Transfer,6,368,2026-02-04 02:00:00,2208,2026-02-06 02:00:00
+ORD-1819,Customer 42,Brownie,Fudge Brownie,Cheese,Davao,Credit Card,10,234,2026-02-04 03:00:00,2340,2026-02-06 03:00:00
+ORD-1820,Customer 186,Donut,Blueberry Muffin,Strawberry,Cotabato,Cash,3,488,2026-02-04 04:00:00,1464,2026-02-06 04:00:00
+ORD-1821,Customer 935,Cookie,Fudge Brownie,Blueberry,General Santos,GCash,4,365,2026-02-04 05:00:00,1460,2026-02-06 05:00:00
+ORD-1822,Customer 398,Cookie,Fudge Brownie,Cheese,Koronadal,Cash,3,148,2026-02-04 06:00:00,444,2026-02-05 06:00:00
+ORD-1823,Customer 223,Donut,Fudge Brownie,Caramel,Davao,Bank Transfer,1,111,2026-02-04 07:00:00,111,2026-02-06 07:00:00
+ORD-1824,Customer 634,Cookie,Chocolate Cake,Caramel,Tacurong,GCash,10,335,2026-02-04 08:00:00,3350,2026-02-07 08:00:00
+ORD-1825,Customer 133,Cake,Cheese Bread,Caramel,Koronadal,Bank Transfer,5,71,2026-02-04 09:00:00,355,2026-02-06 09:00:00
+ORD-1826,Customer 163,Croissant,Blueberry Muffin,Caramel,Tacurong,Credit Card,1,261,2026-02-04 10:00:00,261,2026-02-06 10:00:00
+ORD-1827,Customer 215,Cookie,Cheese Bread,Strawberry,Koronadal,Bank Transfer,1,175,2026-02-04 11:00:00,175,2026-02-07 11:00:00
+ORD-1828,Customer 733,Muffin,Glazed Donut,Chocolate,Koronadal,Bank Transfer,2,462,2026-02-04 12:00:00,924,2026-02-06 12:00:00
+ORD-1829,Customer 235,Cookie,Glazed Donut,Cheese,Cotabato,Credit Card,4,474,2026-02-04 13:00:00,1896,2026-02-06 13:00:00
+ORD-1830,Customer 843,Bread,Glazed Donut,Strawberry,Davao,Cash,6,91,2026-02-04 14:00:00,546,2026-02-06 14:00:00
+ORD-1831,Customer 658,Cake,Almond Croissant,Caramel,Davao,Credit Card,8,147,2026-02-04 15:00:00,1176,2026-02-05 15:00:00
+ORD-1832,Customer 751,Bread,Fudge Brownie,Ube,Koronadal,Credit Card,3,498,2026-02-04 16:00:00,1494,2026-02-06 16:00:00
+ORD-1833,Customer 588,Bread,Almond Croissant,Chocolate,General Santos,Bank Transfer,1,80,2026-02-04 17:00:00,80,2026-02-07 17:00:00
+ORD-1834,Customer 9,Muffin,Chocolate Cake,Ube,General Santos,Cash,3,207,2026-02-04 18:00:00,621,2026-02-07 18:00:00
+ORD-1835,Customer 74,Cake,Glazed Donut,Blueberry,Tacurong,GCash,3,161,2026-02-04 19:00:00,483,2026-02-06 19:00:00
+ORD-1836,Customer 954,Cake,Blueberry Muffin,Ube,Tacurong,Credit Card,5,451,2026-02-04 20:00:00,2255,2026-02-06 20:00:00
+ORD-1837,Customer 492,Cake,Cheese Bread,Blueberry,Cotabato,Cash,4,296,2026-02-04 21:00:00,1184,2026-02-06 21:00:00
+ORD-1838,Customer 913,Cake,Fudge Brownie,Blueberry,Koronadal,Credit Card,4,171,2026-02-04 22:00:00,684,2026-02-07 22:00:00
+ORD-1839,Customer 253,Cake,Butter Cookie,Caramel,Tacurong,Credit Card,9,322,2026-02-04 23:00:00,2898,2026-02-07 23:00:00
+ORD-1840,Customer 230,Muffin,Blueberry Muffin,Blueberry,Tacurong,Credit Card,7,343,2026-02-05 00:00:00,2401,2026-02-06 00:00:00
+ORD-1841,Customer 519,Cookie,Fudge Brownie,Vanilla,Koronadal,Credit Card,4,447,2026-02-05 01:00:00,1788,2026-02-06 01:00:00
+ORD-1842,Customer 174,Bread,Almond Croissant,Cheese,Cotabato,Bank Transfer,3,256,2026-02-05 02:00:00,768,2026-02-06 02:00:00
+ORD-1843,Customer 653,Cake,Almond Croissant,Cheese,Tacurong,Cash,6,159,2026-02-05 03:00:00,954,2026-02-08 03:00:00
+ORD-1844,Customer 168,Brownie,Blueberry Muffin,Caramel,Cotabato,Cash,3,489,2026-02-05 04:00:00,1467,2026-02-06 04:00:00
+ORD-1845,Customer 170,Cookie,Almond Croissant,Vanilla,Davao,Cash,6,327,2026-02-05 05:00:00,1962,2026-02-07 05:00:00
+ORD-1846,Customer 393,Cookie,Glazed Donut,Ube,Cotabato,Credit Card,9,500,2026-02-05 06:00:00,4500,2026-02-07 06:00:00
+ORD-1847,Customer 946,Bread,Chocolate Cake,Strawberry,General Santos,Bank Transfer,6,105,2026-02-05 07:00:00,630,2026-02-08 07:00:00
+ORD-1848,Customer 795,Muffin,Cheese Bread,Ube,General Santos,Credit Card,4,424,2026-02-05 08:00:00,1696,2026-02-06 08:00:00
+ORD-1849,Customer 634,Donut,Chocolate Cake,Strawberry,Cotabato,Credit Card,5,452,2026-02-05 09:00:00,2260,2026-02-07 09:00:00
+ORD-1850,Customer 194,Donut,Fudge Brownie,Blueberry,General Santos,Cash,6,106,2026-02-05 10:00:00,636,2026-02-08 10:00:00
+ORD-1851,Customer 517,Cookie,Cheese Bread,Chocolate,Davao,Credit Card,3,477,2026-02-05 11:00:00,1431,2026-02-06 11:00:00
+ORD-1852,Customer 29,Croissant,Cheese Bread,Strawberry,Koronadal,GCash,8,340,2026-02-05 12:00:00,2720,2026-02-07 12:00:00
+ORD-1853,Customer 165,Croissant,Chocolate Cake,Chocolate,General Santos,Credit Card,4,163,2026-02-05 13:00:00,652,2026-02-06 13:00:00
+ORD-1854,Customer 422,Bread,Blueberry Muffin,Cheese,General Santos,GCash,8,430,2026-02-05 14:00:00,3440,2026-02-08 14:00:00
+ORD-1855,Customer 339,Donut,Cheese Bread,Chocolate,Cotabato,Credit Card,10,434,2026-02-05 15:00:00,4340,2026-02-06 15:00:00
+ORD-1856,Customer 648,Cookie,Chocolate Cake,Cheese,Davao,Bank Transfer,10,357,2026-02-05 16:00:00,3570,2026-02-08 16:00:00
+ORD-1857,Customer 496,Muffin,Cheese Bread,Vanilla,Koronadal,Bank Transfer,3,390,2026-02-05 17:00:00,1170,2026-02-06 17:00:00
+ORD-1858,Customer 365,Donut,Butter Cookie,Vanilla,Cotabato,Cash,10,247,2026-02-05 18:00:00,2470,2026-02-07 18:00:00
+ORD-1859,Customer 833,Cookie,Blueberry Muffin,Caramel,Cotabato,Credit Card,7,470,2026-02-05 19:00:00,3290,2026-02-08 19:00:00
+ORD-1860,Customer 342,Cookie,Glazed Donut,Caramel,Davao,GCash,9,370,2026-02-05 20:00:00,3330,2026-02-08 20:00:00
+ORD-1861,Customer 500,Cake,Cheese Bread,Blueberry,Koronadal,GCash,4,228,2026-02-05 21:00:00,912,2026-02-08 21:00:00
+ORD-1862,Customer 657,Muffin,Butter Cookie,Strawberry,Davao,Credit Card,8,434,2026-02-05 22:00:00,3472,2026-02-06 22:00:00
+ORD-1863,Customer 511,Cake,Glazed Donut,Blueberry,Koronadal,GCash,3,268,2026-02-05 23:00:00,804,2026-02-06 23:00:00
+ORD-1864,Customer 327,Bread,Glazed Donut,Cheese,Davao,Bank Transfer,7,326,2026-02-06 00:00:00,2282,2026-02-08 00:00:00
+ORD-1865,Customer 217,Cake,Fudge Brownie,Blueberry,Cotabato,GCash,3,486,2026-02-06 01:00:00,1458,2026-02-09 01:00:00
+ORD-1866,Customer 301,Brownie,Cheese Bread,Chocolate,Cotabato,Cash,7,65,2026-02-06 02:00:00,455,2026-02-09 02:00:00
+ORD-1867,Customer 132,Cake,Chocolate Cake,Cheese,Tacurong,Bank Transfer,10,428,2026-02-06 03:00:00,4280,2026-02-07 03:00:00
+ORD-1868,Customer 804,Brownie,Cheese Bread,Caramel,General Santos,Bank Transfer,10,110,2026-02-06 04:00:00,1100,2026-02-07 04:00:00
+ORD-1869,Customer 70,Donut,Butter Cookie,Vanilla,Davao,Bank Transfer,6,103,2026-02-06 05:00:00,618,2026-02-08 05:00:00
+ORD-1870,Customer 252,Croissant,Glazed Donut,Caramel,Tacurong,Credit Card,2,217,2026-02-06 06:00:00,434,2026-02-08 06:00:00
+ORD-1871,Customer 415,Cookie,Cheese Bread,Strawberry,General Santos,Credit Card,3,75,2026-02-06 07:00:00,225,2026-02-07 07:00:00
+ORD-1872,Customer 787,Brownie,Chocolate Cake,Cheese,Davao,Bank Transfer,6,385,2026-02-06 08:00:00,2310,2026-02-09 08:00:00
+ORD-1873,Customer 445,Muffin,Fudge Brownie,Cheese,Koronadal,Credit Card,4,114,2026-02-06 09:00:00,456,2026-02-08 09:00:00
+ORD-1874,Customer 876,Cake,Cheese Bread,Chocolate,General Santos,GCash,6,149,2026-02-06 10:00:00,894,2026-02-07 10:00:00
+ORD-1875,Customer 182,Brownie,Blueberry Muffin,Strawberry,Cotabato,Credit Card,1,123,2026-02-06 11:00:00,123,2026-02-07 11:00:00
+ORD-1876,Customer 167,Muffin,Fudge Brownie,Vanilla,Tacurong,Credit Card,10,241,2026-02-06 12:00:00,2410,2026-02-09 12:00:00
+ORD-1877,Customer 91,Croissant,Chocolate Cake,Ube,General Santos,Bank Transfer,1,220,2026-02-06 13:00:00,220,2026-02-07 13:00:00
+ORD-1878,Customer 714,Croissant,Butter Cookie,Cheese,General Santos,Cash,3,322,2026-02-06 14:00:00,966,2026-02-07 14:00:00
+ORD-1879,Customer 858,Cake,Glazed Donut,Cheese,Cotabato,Cash,8,426,2026-02-06 15:00:00,3408,2026-02-08 15:00:00
+ORD-1880,Customer 531,Bread,Cheese Bread,Chocolate,Davao,Cash,8,236,2026-02-06 16:00:00,1888,2026-02-07 16:00:00
+ORD-1881,Customer 39,Cake,Chocolate Cake,Blueberry,Koronadal,GCash,4,72,2026-02-06 17:00:00,288,2026-02-07 17:00:00
+ORD-1882,Customer 126,Donut,Fudge Brownie,Vanilla,Cotabato,Credit Card,6,440,2026-02-06 18:00:00,2640,2026-02-08 18:00:00
+ORD-1883,Customer 451,Brownie,Blueberry Muffin,Caramel,Koronadal,Cash,8,477,2026-02-06 19:00:00,3816,2026-02-09 19:00:00
+ORD-1884,Customer 173,Cookie,Chocolate Cake,Strawberry,Davao,Bank Transfer,7,230,2026-02-06 20:00:00,1610,2026-02-09 20:00:00
+ORD-1885,Customer 653,Bread,Almond Croissant,Cheese,General Santos,Cash,7,376,2026-02-06 21:00:00,2632,2026-02-08 21:00:00
+ORD-1886,Customer 754,Cake,Blueberry Muffin,Cheese,Koronadal,Cash,4,157,2026-02-06 22:00:00,628,2026-02-08 22:00:00
+ORD-1887,Customer 220,Muffin,Fudge Brownie,Caramel,Tacurong,Credit Card,9,384,2026-02-06 23:00:00,3456,2026-02-09 23:00:00
+ORD-1888,Customer 638,Bread,Butter Cookie,Vanilla,Tacurong,Credit Card,10,211,2026-02-07 00:00:00,2110,2026-02-10 00:00:00
+ORD-1889,Customer 58,Brownie,Glazed Donut,Blueberry,Cotabato,Credit Card,6,351,2026-02-07 01:00:00,2106,2026-02-10 01:00:00
+ORD-1890,Customer 660,Bread,Fudge Brownie,Cheese,Davao,GCash,3,255,2026-02-07 02:00:00,765,2026-02-10 02:00:00
+ORD-1891,Customer 476,Brownie,Butter Cookie,Vanilla,Cotabato,GCash,5,127,2026-02-07 03:00:00,635,2026-02-10 03:00:00
+ORD-1892,Customer 456,Cake,Cheese Bread,Caramel,Cotabato,Cash,5,65,2026-02-07 04:00:00,325,2026-02-09 04:00:00
+ORD-1893,Customer 829,Brownie,Chocolate Cake,Chocolate,Cotabato,Credit Card,5,376,2026-02-07 05:00:00,1880,2026-02-08 05:00:00
+ORD-1894,Customer 895,Bread,Almond Croissant,Blueberry,Tacurong,Cash,8,145,2026-02-07 06:00:00,1160,2026-02-10 06:00:00
+ORD-1895,Customer 361,Muffin,Blueberry Muffin,Strawberry,Tacurong,Bank Transfer,9,196,2026-02-07 07:00:00,1764,2026-02-10 07:00:00
+ORD-1896,Customer 935,Croissant,Blueberry Muffin,Cheese,Cotabato,Bank Transfer,9,51,2026-02-07 08:00:00,459,2026-02-08 08:00:00
+ORD-1897,Customer 1,Bread,Chocolate Cake,Vanilla,Tacurong,Credit Card,6,59,2026-02-07 09:00:00,354,2026-02-08 09:00:00
+ORD-1898,Customer 387,Brownie,Almond Croissant,Chocolate,Davao,Credit Card,6,483,2026-02-07 10:00:00,2898,2026-02-08 10:00:00
+ORD-1899,Customer 973,Croissant,Chocolate Cake,Strawberry,Cotabato,Bank Transfer,9,174,2026-02-07 11:00:00,1566,2026-02-08 11:00:00
+ORD-1900,Customer 348,Brownie,Cheese Bread,Ube,Tacurong,Credit Card,4,130,2026-02-07 12:00:00,520,2026-02-08 12:00:00
+ORD-1901,Customer 190,Muffin,Butter Cookie,Vanilla,Koronadal,GCash,6,189,2026-02-07 13:00:00,1134,2026-02-08 13:00:00
+ORD-1902,Customer 505,Brownie,Fudge Brownie,Vanilla,Cotabato,GCash,4,375,2026-02-07 14:00:00,1500,2026-02-09 14:00:00
+ORD-1903,Customer 191,Cake,Blueberry Muffin,Strawberry,Cotabato,Credit Card,1,199,2026-02-07 15:00:00,199,2026-02-08 15:00:00
+ORD-1904,Customer 508,Cookie,Cheese Bread,Chocolate,Davao,Bank Transfer,7,337,2026-02-07 16:00:00,2359,2026-02-08 16:00:00
+ORD-1905,Customer 369,Bread,Butter Cookie,Ube,General Santos,Cash,10,410,2026-02-07 17:00:00,4100,2026-02-09 17:00:00
+ORD-1906,Customer 409,Cookie,Cheese Bread,Caramel,General Santos,Credit Card,6,389,2026-02-07 18:00:00,2334,2026-02-08 18:00:00
+ORD-1907,Customer 824,Brownie,Almond Croissant,Chocolate,Davao,Credit Card,9,178,2026-02-07 19:00:00,1602,2026-02-10 19:00:00
+ORD-1908,Customer 929,Muffin,Blueberry Muffin,Blueberry,Davao,Cash,7,487,2026-02-07 20:00:00,3409,2026-02-10 20:00:00
+ORD-1909,Customer 934,Bread,Fudge Brownie,Cheese,Davao,Credit Card,7,288,2026-02-07 21:00:00,2016,2026-02-08 21:00:00
+ORD-1910,Customer 117,Brownie,Chocolate Cake,Strawberry,General Santos,Cash,2,107,2026-02-07 22:00:00,214,2026-02-09 22:00:00
+ORD-1911,Customer 134,Croissant,Chocolate Cake,Caramel,Davao,Bank Transfer,9,247,2026-02-07 23:00:00,2223,2026-02-10 23:00:00
+ORD-1912,Customer 58,Donut,Butter Cookie,Ube,Tacurong,GCash,10,260,2026-02-08 00:00:00,2600,2026-02-10 00:00:00
+ORD-1913,Customer 556,Brownie,Fudge Brownie,Strawberry,Cotabato,Bank Transfer,9,451,2026-02-08 01:00:00,4059,2026-02-11 01:00:00
+ORD-1914,Customer 685,Cookie,Glazed Donut,Strawberry,Cotabato,GCash,6,439,2026-02-08 02:00:00,2634,2026-02-09 02:00:00
+ORD-1915,Customer 672,Bread,Almond Croissant,Chocolate,Koronadal,Cash,3,94,2026-02-08 03:00:00,282,2026-02-10 03:00:00
+ORD-1916,Customer 173,Cookie,Butter Cookie,Cheese,Koronadal,GCash,1,146,2026-02-08 04:00:00,146,2026-02-10 04:00:00
+ORD-1917,Customer 829,Bread,Glazed Donut,Blueberry,Cotabato,Bank Transfer,4,328,2026-02-08 05:00:00,1312,2026-02-10 05:00:00
+ORD-1918,Customer 815,Brownie,Cheese Bread,Vanilla,Tacurong,GCash,3,72,2026-02-08 06:00:00,216,2026-02-11 06:00:00
+ORD-1919,Customer 149,Cake,Almond Croissant,Vanilla,General Santos,Cash,1,459,2026-02-08 07:00:00,459,2026-02-11 07:00:00
+ORD-1920,Customer 80,Croissant,Cheese Bread,Strawberry,General Santos,GCash,3,440,2026-02-08 08:00:00,1320,2026-02-11 08:00:00
+ORD-1921,Customer 886,Brownie,Fudge Brownie,Cheese,Tacurong,Credit Card,4,384,2026-02-08 09:00:00,1536,2026-02-09 09:00:00
+ORD-1922,Customer 213,Cookie,Blueberry Muffin,Ube,General Santos,Bank Transfer,8,93,2026-02-08 10:00:00,744,2026-02-11 10:00:00
+ORD-1923,Customer 203,Donut,Almond Croissant,Ube,Davao,Credit Card,9,76,2026-02-08 11:00:00,684,2026-02-09 11:00:00
+ORD-1924,Customer 764,Donut,Glazed Donut,Caramel,Cotabato,Cash,3,331,2026-02-08 12:00:00,993,2026-02-10 12:00:00
+ORD-1925,Customer 229,Muffin,Blueberry Muffin,Chocolate,Cotabato,GCash,6,146,2026-02-08 13:00:00,876,2026-02-10 13:00:00
+ORD-1926,Customer 676,Bread,Chocolate Cake,Cheese,Tacurong,Credit Card,10,85,2026-02-08 14:00:00,850,2026-02-09 14:00:00
+ORD-1927,Customer 227,Cookie,Glazed Donut,Cheese,General Santos,Credit Card,5,158,2026-02-08 15:00:00,790,2026-02-11 15:00:00
+ORD-1928,Customer 659,Muffin,Butter Cookie,Chocolate,Koronadal,GCash,6,104,2026-02-08 16:00:00,624,2026-02-09 16:00:00
+ORD-1929,Customer 532,Cookie,Chocolate Cake,Ube,Koronadal,GCash,4,241,2026-02-08 17:00:00,964,2026-02-10 17:00:00
+ORD-1930,Customer 441,Bread,Chocolate Cake,Ube,General Santos,Bank Transfer,10,268,2026-02-08 18:00:00,2680,2026-02-10 18:00:00
+ORD-1931,Customer 402,Brownie,Butter Cookie,Ube,Koronadal,Credit Card,6,234,2026-02-08 19:00:00,1404,2026-02-09 19:00:00
+ORD-1932,Customer 47,Brownie,Almond Croissant,Strawberry,Tacurong,Credit Card,7,118,2026-02-08 20:00:00,826,2026-02-11 20:00:00
+ORD-1933,Customer 233,Donut,Chocolate Cake,Cheese,Tacurong,Cash,9,366,2026-02-08 21:00:00,3294,2026-02-11 21:00:00
+ORD-1934,Customer 305,Brownie,Fudge Brownie,Vanilla,General Santos,Bank Transfer,10,179,2026-02-08 22:00:00,1790,2026-02-09 22:00:00
+ORD-1935,Customer 526,Brownie,Glazed Donut,Chocolate,Koronadal,Cash,7,104,2026-02-08 23:00:00,728,2026-02-09 23:00:00
+ORD-1936,Customer 143,Cake,Blueberry Muffin,Ube,Tacurong,Credit Card,6,427,2026-02-09 00:00:00,2562,2026-02-12 00:00:00
+ORD-1937,Customer 415,Donut,Chocolate Cake,Caramel,Tacurong,Cash,1,146,2026-02-09 01:00:00,146,2026-02-11 01:00:00
+ORD-1938,Customer 513,Muffin,Glazed Donut,Ube,Davao,Credit Card,2,385,2026-02-09 02:00:00,770,2026-02-10 02:00:00
+ORD-1939,Customer 373,Croissant,Cheese Bread,Ube,Davao,Credit Card,1,136,2026-02-09 03:00:00,136,2026-02-12 03:00:00
+ORD-1940,Customer 566,Cake,Glazed Donut,Blueberry,Tacurong,Cash,9,343,2026-02-09 04:00:00,3087,2026-02-12 04:00:00
+ORD-1941,Customer 886,Muffin,Blueberry Muffin,Strawberry,General Santos,Cash,10,168,2026-02-09 05:00:00,1680,2026-02-11 05:00:00
+ORD-1942,Customer 259,Bread,Glazed Donut,Chocolate,Cotabato,GCash,10,257,2026-02-09 06:00:00,2570,2026-02-11 06:00:00
+ORD-1943,Customer 656,Cake,Butter Cookie,Blueberry,Cotabato,GCash,9,383,2026-02-09 07:00:00,3447,2026-02-11 07:00:00
+ORD-1944,Customer 471,Muffin,Blueberry Muffin,Blueberry,Tacurong,GCash,7,462,2026-02-09 08:00:00,3234,2026-02-11 08:00:00
+ORD-1945,Customer 953,Bread,Almond Croissant,Caramel,Tacurong,Credit Card,2,203,2026-02-09 09:00:00,406,2026-02-11 09:00:00
+ORD-1946,Customer 971,Donut,Cheese Bread,Cheese,Tacurong,Cash,6,84,2026-02-09 10:00:00,504,2026-02-10 10:00:00
+ORD-1947,Customer 12,Croissant,Butter Cookie,Caramel,General Santos,Bank Transfer,4,128,2026-02-09 11:00:00,512,2026-02-12 11:00:00
+ORD-1948,Customer 330,Bread,Almond Croissant,Cheese,Davao,Credit Card,1,116,2026-02-09 12:00:00,116,2026-02-10 12:00:00
+ORD-1949,Customer 736,Brownie,Glazed Donut,Cheese,Tacurong,Bank Transfer,1,392,2026-02-09 13:00:00,392,2026-02-10 13:00:00
+ORD-1950,Customer 784,Cookie,Blueberry Muffin,Chocolate,Tacurong,Cash,5,462,2026-02-09 14:00:00,2310,2026-02-10 14:00:00
+ORD-1951,Customer 968,Bread,Cheese Bread,Ube,Koronadal,Credit Card,2,83,2026-02-09 15:00:00,166,2026-02-10 15:00:00
+ORD-1952,Customer 358,Bread,Butter Cookie,Chocolate,General Santos,Bank Transfer,4,146,2026-02-09 16:00:00,584,2026-02-10 16:00:00
+ORD-1953,Customer 972,Croissant,Almond Croissant,Strawberry,Tacurong,Bank Transfer,1,218,2026-02-09 17:00:00,218,2026-02-11 17:00:00
+ORD-1954,Customer 408,Cookie,Almond Croissant,Cheese,Koronadal,GCash,4,218,2026-02-09 18:00:00,872,2026-02-11 18:00:00
+ORD-1955,Customer 668,Brownie,Cheese Bread,Blueberry,Cotabato,GCash,6,200,2026-02-09 19:00:00,1200,2026-02-12 19:00:00
+ORD-1956,Customer 373,Muffin,Fudge Brownie,Ube,Tacurong,GCash,10,120,2026-02-09 20:00:00,1200,2026-02-10 20:00:00
+ORD-1957,Customer 8,Muffin,Glazed Donut,Vanilla,Tacurong,Credit Card,4,52,2026-02-09 21:00:00,208,2026-02-12 21:00:00
+ORD-1958,Customer 122,Bread,Cheese Bread,Strawberry,Koronadal,Cash,1,363,2026-02-09 22:00:00,363,2026-02-11 22:00:00
+ORD-1959,Customer 348,Cookie,Almond Croissant,Chocolate,General Santos,Cash,7,81,2026-02-09 23:00:00,567,2026-02-11 23:00:00
+ORD-1960,Customer 676,Cookie,Chocolate Cake,Caramel,Tacurong,GCash,2,336,2026-02-10 00:00:00,672,2026-02-12 00:00:00
+ORD-1961,Customer 90,Brownie,Butter Cookie,Strawberry,Cotabato,GCash,9,131,2026-02-10 01:00:00,1179,2026-02-11 01:00:00
+ORD-1962,Customer 648,Croissant,Cheese Bread,Strawberry,Tacurong,GCash,3,92,2026-02-10 02:00:00,276,2026-02-11 02:00:00
+ORD-1963,Customer 698,Donut,Fudge Brownie,Ube,Cotabato,Bank Transfer,8,440,2026-02-10 03:00:00,3520,2026-02-12 03:00:00
+ORD-1964,Customer 316,Muffin,Almond Croissant,Strawberry,Davao,GCash,8,154,2026-02-10 04:00:00,1232,2026-02-13 04:00:00
+ORD-1965,Customer 178,Croissant,Glazed Donut,Strawberry,Davao,Bank Transfer,3,50,2026-02-10 05:00:00,150,2026-02-13 05:00:00
+ORD-1966,Customer 540,Cake,Almond Croissant,Vanilla,Cotabato,Cash,4,110,2026-02-10 06:00:00,440,2026-02-12 06:00:00
+ORD-1967,Customer 732,Muffin,Glazed Donut,Caramel,General Santos,Credit Card,2,319,2026-02-10 07:00:00,638,2026-02-13 07:00:00
+ORD-1968,Customer 869,Croissant,Cheese Bread,Caramel,Tacurong,Credit Card,4,229,2026-02-10 08:00:00,916,2026-02-12 08:00:00
+ORD-1969,Customer 41,Muffin,Glazed Donut,Caramel,Tacurong,Credit Card,9,273,2026-02-10 09:00:00,2457,2026-02-13 09:00:00
+ORD-1970,Customer 740,Donut,Blueberry Muffin,Cheese,Davao,Credit Card,2,55,2026-02-10 10:00:00,110,2026-02-12 10:00:00
+ORD-1971,Customer 704,Cake,Blueberry Muffin,Blueberry,Cotabato,Bank Transfer,3,152,2026-02-10 11:00:00,456,2026-02-13 11:00:00
+ORD-1972,Customer 923,Donut,Blueberry Muffin,Caramel,Tacurong,Bank Transfer,4,59,2026-02-10 12:00:00,236,2026-02-11 12:00:00
+ORD-1973,Customer 502,Brownie,Fudge Brownie,Strawberry,Tacurong,GCash,5,120,2026-02-10 13:00:00,600,2026-02-12 13:00:00
+ORD-1974,Customer 959,Cake,Fudge Brownie,Strawberry,General Santos,Bank Transfer,1,139,2026-02-10 14:00:00,139,2026-02-12 14:00:00
+ORD-1975,Customer 145,Bread,Chocolate Cake,Caramel,Koronadal,GCash,7,275,2026-02-10 15:00:00,1925,2026-02-13 15:00:00
+ORD-1976,Customer 201,Croissant,Fudge Brownie,Ube,Davao,GCash,10,207,2026-02-10 16:00:00,2070,2026-02-12 16:00:00
+ORD-1977,Customer 929,Cake,Cheese Bread,Caramel,Davao,Credit Card,7,277,2026-02-10 17:00:00,1939,2026-02-12 17:00:00
+ORD-1978,Customer 724,Brownie,Almond Croissant,Strawberry,Koronadal,Bank Transfer,9,454,2026-02-10 18:00:00,4086,2026-02-12 18:00:00
+ORD-1979,Customer 461,Brownie,Almond Croissant,Cheese,Tacurong,Bank Transfer,4,175,2026-02-10 19:00:00,700,2026-02-11 19:00:00
+ORD-1980,Customer 732,Donut,Chocolate Cake,Chocolate,General Santos,GCash,6,493,2026-02-10 20:00:00,2958,2026-02-11 20:00:00
+ORD-1981,Customer 752,Muffin,Fudge Brownie,Chocolate,General Santos,GCash,2,258,2026-02-10 21:00:00,516,2026-02-13 21:00:00
+ORD-1982,Customer 925,Cake,Glazed Donut,Caramel,Davao,Cash,4,146,2026-02-10 22:00:00,584,2026-02-11 22:00:00
+ORD-1983,Customer 909,Croissant,Chocolate Cake,Vanilla,General Santos,Cash,2,123,2026-02-10 23:00:00,246,2026-02-13 23:00:00
+ORD-1984,Customer 558,Cake,Glazed Donut,Caramel,Koronadal,GCash,10,164,2026-02-11 00:00:00,1640,2026-02-12 00:00:00
+ORD-1985,Customer 547,Cookie,Glazed Donut,Ube,Tacurong,Cash,5,240,2026-02-11 01:00:00,1200,2026-02-14 01:00:00
+ORD-1986,Customer 253,Muffin,Butter Cookie,Caramel,Koronadal,Cash,7,219,2026-02-11 02:00:00,1533,2026-02-12 02:00:00
+ORD-1987,Customer 390,Croissant,Almond Croissant,Chocolate,Cotabato,GCash,1,356,2026-02-11 03:00:00,356,2026-02-12 03:00:00
+ORD-1988,Customer 594,Croissant,Blueberry Muffin,Strawberry,Davao,GCash,10,497,2026-02-11 04:00:00,4970,2026-02-14 04:00:00
+ORD-1989,Customer 883,Bread,Fudge Brownie,Caramel,General Santos,Bank Transfer,10,253,2026-02-11 05:00:00,2530,2026-02-13 05:00:00
+ORD-1990,Customer 256,Donut,Glazed Donut,Strawberry,Cotabato,GCash,7,105,2026-02-11 06:00:00,735,2026-02-13 06:00:00
+ORD-1991,Customer 709,Bread,Butter Cookie,Strawberry,General Santos,GCash,10,257,2026-02-11 07:00:00,2570,2026-02-12 07:00:00
+ORD-1992,Customer 815,Croissant,Almond Croissant,Vanilla,Tacurong,Credit Card,6,90,2026-02-11 08:00:00,540,2026-02-14 08:00:00
+ORD-1993,Customer 921,Muffin,Blueberry Muffin,Strawberry,Tacurong,Bank Transfer,6,81,2026-02-11 09:00:00,486,2026-02-13 09:00:00
+ORD-1994,Customer 450,Cake,Glazed Donut,Chocolate,Tacurong,Bank Transfer,8,64,2026-02-11 10:00:00,512,2026-02-14 10:00:00
+ORD-1995,Customer 10,Cake,Glazed Donut,Cheese,General Santos,Bank Transfer,8,111,2026-02-11 11:00:00,888,2026-02-13 11:00:00
+ORD-1996,Customer 824,Muffin,Chocolate Cake,Cheese,Cotabato,Credit Card,6,204,2026-02-11 12:00:00,1224,2026-02-14 12:00:00
+ORD-1997,Customer 798,Croissant,Chocolate Cake,Blueberry,Tacurong,GCash,3,333,2026-02-11 13:00:00,999,2026-02-12 13:00:00
+ORD-1998,Customer 242,Brownie,Almond Croissant,Ube,Cotabato,Bank Transfer,5,258,2026-02-11 14:00:00,1290,2026-02-14 14:00:00
+ORD-1999,Customer 251,Cake,Blueberry Muffin,Caramel,General Santos,Bank Transfer,2,369,2026-02-11 15:00:00,738,2026-02-13 15:00:00
